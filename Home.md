@@ -8,6 +8,7 @@ Supercomputer paths:
 | Path | Description |
 | --- | --- |
 | /fslgroup/fslg_census/compute/projects/Mexico_Census | Home path of Mexico Census project |
+| /fslgroup/fslg_death/compute/utah_death_2 | Home path of the Utah Death Records Project |
 
 V Drive paths:
 | Path | Description |
