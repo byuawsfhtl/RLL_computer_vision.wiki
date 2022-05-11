@@ -1,11 +1,11 @@
 There are two different teams that can help us create training data, weather it be for HWR or for segmenting
 
-First Response Team:
+## First Response Team:
 Current team lead: Britton Davis: brittonpdavis.ed@gmail.com
 Just send them instructions and some examples.
 
 
-Ghana:
+## Ghana:
 They are good at labeling lots of data fast. 
 1. upload the images you need labeled to box - use this link and make a folder for your project  https://byu.app.box.com/folder/126115982901?s=mhes8u2ubpl5nl6qk037ehutdegefrbi
 2. Upload the jsons from label me of the labeled images (this requires labeling 3-10 images to give Ghana an example of how to label it properly)
