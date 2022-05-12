@@ -14,5 +14,4 @@ Supercomputer paths:
 V Drive paths:
 | Path | Description |
 | --- | --- |
-| examplePath | exampleDescription | 
 | V:\lab_items\HWR_predictions.mp4 | A video demonstrating how to use Demark's HWR models that they build |
