@@ -12,8 +12,9 @@ If you need a review of how to use Labelme, you can ask anyone on my team who is
 3. Put a shareable link to it on this google doc https://docs.google.com/spreadsheets/d/1XCdqq25v2u2aEUF9GKRcCdsMHtXVAkCVQk0g7_A4JRc/edit?usp=sharing
 4. Email Augustine and Ryan about the task kanboateng@gmail.com ryan@source-hive.com 
 
-## Creating Training Data for HWR Transcriptions
-1. Make CSV of all of the images in the first column. 
-2. Create an empty column by inserting a comma after each file name. 
-3. Upload the CSV to Google Drive. Put the images in a Google Drive folder or on the V drive. 
+## How to Format Training Data for HWR Transcriptions
+To have transcriptions for each image, we need a CSV with the image name and the transcription. To create this:
+1. Save a list of all the images to be transcribed to a CSV.
+2. Create an empty column for the transcription by inserting a comma after each file name. (I believe you can use the sed command for this.)
+3. Upload the CSV to Google Drive. Put the images in a place that is accessible to whomever will be transcribing it. 
 4. Send to Rapid Response Team or Ghana. 
