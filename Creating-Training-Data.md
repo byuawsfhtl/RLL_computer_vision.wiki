@@ -1,4 +1,4 @@
-There are two different teams that can help us create training data, weather it be for HWR or for segmenting
+There are two different teams that can help us create training data, whether it be for HWR or for segmenting
 
 ## First Response Team:
 Current team lead: Britton Davis: brittonpdavis.ed@gmail.com
@@ -12,7 +12,8 @@ If you need a review of how to use Labelme, you can ask anyone on my team who is
 3. Put a shareable link to it on this google doc https://docs.google.com/spreadsheets/d/1XCdqq25v2u2aEUF9GKRcCdsMHtXVAkCVQk0g7_A4JRc/edit?usp=sharing
 4. Email Augustine and Ryan about the task kanboateng@gmail.com ryan@source-hive.com 
 
-## Creating Training Data of Transcriptions
+## Creating Training Data for HWR Transcriptions
 1. Make CSV of all of the images in the first column. 
 2. Create an empty column by inserting a comma after each file name. 
 3. Upload the CSV to Google Drive. Put the images in a Google Drive folder or on the V drive. 
+4. Send to Rapid Response Team or Ghana. 
