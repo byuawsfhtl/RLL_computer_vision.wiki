@@ -20,6 +20,9 @@ To have transcriptions for each image, we need a CSV with the image name and the
 4. Send to Rapid Response Team or Ghana. 
 
 ## Labelme
-This is not meant to be a full guide on label me, just some paths and commands to get the program up and running.
+This is just some paths and commands to get the program up and running.
 1. Activate the environment by running: `V:\FHSS-JoePriceResearch\papers\current\tree_growth\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\Scripts\activate labelme`
 2. Run the program by running `python -m labelme`
+3. Open up the directory that you images are in
+4. Create polygons around regions of interest and give them proper titles
+5. The csv's and images can then be used to train a model to do segmenting
