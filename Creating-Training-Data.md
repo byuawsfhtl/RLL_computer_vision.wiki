@@ -18,3 +18,8 @@ To have transcriptions for each image, we need a CSV with the image name and the
 2. Create an empty column for the transcription by inserting a comma after each file name. (I believe you can use the sed command for this.)
 3. Upload the CSV to Google Drive. Put the images in a place that is accessible to whomever will be transcribing it. 
 4. Send to Rapid Response Team or Ghana. 
+
+## Labelme
+This is not meant to be a full guide on label me, just some paths and commands to get the program up and running.
+1. Activate the environment by running: `V:\FHSS-JoePriceResearch\papers\current\tree_growth\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\Scripts\activate labelme`
+2. Run the program by running `python -m labelme`
