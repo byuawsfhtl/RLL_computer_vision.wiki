@@ -1,4 +1,4 @@
-# When to train a model with rows and columns
+## When to train a model with rows and columns
 If the records being segmented are in a grid format or contain information for lots of people then there is a very good chance you will want to use this tutorial in order to train your model. Census Records are examples of records that will often use this tutorial.
  
 If the records being segmented only contains the information for one person, such as death records, please refer to the other tutorial in order to train a model to segment those records. 
