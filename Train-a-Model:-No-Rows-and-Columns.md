@@ -68,8 +68,16 @@ Click on title in the top left corner and type in the new name you would like.
 
 **After:**
 
+**(I personally would keep the BASE_LR the same as the original 0.0025 instead of 0.02)**
 
 ![10](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/train%20a%20model%20no%20rows%20and%20cols/10.jpg?raw=true)
 
+**Before:**
 
-10
+![11](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/train%20a%20model%20no%20rows%20and%20cols/11.jpg?raw=true)
+
+**After:**
+
+![12](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/train%20a%20model%20no%20rows%20and%20cols/12.jpg?raw=true)
+
+# Step 3: Run the code
