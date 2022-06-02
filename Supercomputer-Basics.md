@@ -177,9 +177,8 @@ _rm –r directoryname – deletes the directory and all files in it_
 
 * rm –r census_scripts – deletes census_scripts and all files in it
 
-## Creating and using environments
+# Creating and using environments
 
- 
 An environment gives you a sandbox that allows you to download packages and use them on the supercomputer without downloading it everywhere on the supercomputer. It allows you to download packages while removing the risk of breaking something somewhere else.
 
 Because we do not have download permissions for the entire supercomputer, we must use an environment to use any packages that are not on the supercomputer.
@@ -228,7 +227,7 @@ _rm –r env_name – deletes the enviroment_
 
 (Conda environments require a slightly different process to create and use. At this point, it is not likely that you will need to use them, but if the situation arises, a few Google searches should give enough direction to figure it out.)
 
-## Running basic scripts
+# Running basic scripts
 
 Python scripts are fairly easy to run. However, if your python scripts require certain packages you will need to activate an environment that contains those packages in order for the script to run properly. (Creating and activating an environment will be covered in the next section.) After activating your environment, run your script by typing python before the name of the script.
 
@@ -246,9 +245,8 @@ _bash script.sh_
 
 * bash compress.sh – runs the shell script compress.sh
 
-## Creating sbatch scripts
+# Creating sbatch scripts
 
- 
 If you are running a script that requires more computing power (i.e. need GPU for segmentation of HWR) you need to run a sbatch shell script.
 
 When creating an sbatch script it is typically easiest to copy an already existing sbatch script that performs a similar function. However, if you would like to create a new sbatch script from scratch, there is a useful job script generator at https://rc.byu.edu/documentation/slurm/script-generator that will give you code that you should include at the top of your script.
@@ -294,7 +292,7 @@ When running an sbatch script, it begins at the root directory and so you will n
 
 **Looking at existing sbatch scripts is the best way of understanding what is going on in sbatch scripts and can be used as a base template for new sbatch scripts**
 
-## Running sbatch scripts
+# Running sbatch scripts
 
 To run an sbatch script:
 
@@ -320,7 +318,7 @@ _sbatch script.sh input – runs the script using the given input_
 
 * sbatch run_segmentation.sh ohio – runs the sbatch script run_segmentation.sh with input ohio (most likely will segment images in an ohio folder, depending on how the script is coded)
 
-## File management
+# File management
 
 File management is one of the most important aspects of effective supercomputer use (and often the most neglected). Compressing unused files, deleting compressed files, and having an organized set of directories helps things stay running smoothly
 
@@ -352,7 +350,7 @@ _rm –r 1920_census_seg_img_
 
 The tar file containing the compressed images can be decompressed in order to recover the deleted images
 
-## Other helpful tips
+# Other helpful tips
 
 **Other useful tips**
 
@@ -402,7 +400,7 @@ _chmod 777 * - give all permissions for all files in the directory_
 
 There are lots of little tricks for file manipulations that involve *. Just think logically and find uses that save time.
 
-## Supercomputer GUI (Visual Supercomputer)
+# Supercomputer GUI (Visual Supercomputer)
 
 If you are having trouble with the supercomputer, the visual supercomputer might be able to help you complete some basic tasks on the supercomputer. It is also a great way to double check if scripts ran properly because you can see image files.
 
