@@ -1,6 +1,9 @@
+# Supercomputer SLURM commands
+
+See the [Office of Research Computing's](https://rc.byu.edu/wiki/?id=SLURM+Commands) website.
+
 # Creating a supercomputer account
 
- 
 Before you will be able to access the supercomputer  you will need to create an account. This can be done at:
 
 https://rc.byu.edu/
@@ -226,3 +229,187 @@ _rm –r env_name – deletes the enviroment_
 (Conda environments require a slightly different process to create and use. At this point, it is not likely that you will need to use them, but if the situation arises, a few Google searches should give enough direction to figure it out.)
 
 ## Running basic scripts
+
+Python scripts are fairly easy to run. However, if your python scripts require certain packages you will need to activate an environment that contains those packages in order for the script to run properly. (Creating and activating an environment will be covered in the next section.) After activating your environment, run your script by typing python before the name of the script.
+
+_python script.py – runs the python script_
+
+* python directory_prep.py – runs the python script directory_prep.py
+
+Shell scripts can be run in a variety of ways. To run a shell script that doesn’t utilize the supercomputer’s computing power:
+
+_sh script.sh_
+
+* sh compress.sh – runs the shell script compress.sh
+
+_bash script.sh_
+
+* bash compress.sh – runs the shell script compress.sh
+
+## Creating sbatch scripts
+
+ 
+If you are running a script that requires more computing power (i.e. need GPU for segmentation of HWR) you need to run a sbatch shell script.
+
+When creating an sbatch script it is typically easiest to copy an already existing sbatch script that performs a similar function. However, if you would like to create a new sbatch script from scratch, there is a useful job script generator at https://rc.byu.edu/documentation/slurm/script-generator that will give you code that you should include at the top of your script.
+
+Some baseline parameters to use while creating a script that work well for segmentation and HWR:
+
+* Limit this job to one node: checked
+* Number of GPUs: 1
+* Memory per processor: 8192 MB
+* Walltime: 24 hours
+* Job is a test job: Leave unchecked
+* Job is preemptable: Leave unchecked
+* I am in a file sharing group and my group members need to read/modify my output files: Leave unchecked
+* Need Licenses?: Leave unchecked
+* Job name: Pick a name that isn’t too long but is descriptive enough to know what is being run
+* Receive email for job events: You can check any of those boxes, but I would recommend checking end and abort, with only checking abort as a bare minimum
+* Email address: type in your email address
+* Features: Don’t bother with any of those
+
+Once you have entered all this information, copy and paste the code at the bottom of the webpage into your script
+
+The basic structure of an sbatch script is as follows
+
+1. Copy and pasted job script from supercomputer website
+2. module load python/3.8
+3. activate your environment
+4. Run your (most likely) python script(s) along with any other needed shell commands
+
+If you are running a split job (many of the segmentation jobs use these), you will want to place the following code into the start of your script
+
+`#SBATCH --array=1-1000 # number of albums`
+
+Place with the rest of the #SBATCH lines of code
+```
+# Compatibility variables for PBS. Delete if not needed.
+export PBS_NODEFILE=`/fslapps/fslutils/generate_pbs_nodefile`
+export PBS_JOBID=$SLURM_JOB_ID
+export PBS_O_WORKDIR="$SLURM_SUBMIT_DIR"
+```
+Place after the #SBATCH lines of code but before the line that says # Set the max number of threads to use…
+
+When running an sbatch script, it begins at the root directory and so you will need to make sure to type to type out filepaths to where the scripts you want to run within the sbatch script.
+
+**Looking at existing sbatch scripts is the best way of understanding what is going on in sbatch scripts and can be used as a base template for new sbatch scripts**
+
+## Running sbatch scripts
+
+To run an sbatch script:
+
+_sbatch script.sh – runs the sbatch shell script_
+
+* sbatch run_segmentation.sh – runs the sbatch script run_segmentation.sh
+
+After running an sbatch script you will be given a job number that will help you get information on the status of the script you are running
+
+_squeue –u username – returns the job number and status of all the jobs you are running_
+
+* squeue –u lojin – returns the job number and status of all jobs that user lojin is running
+
+Sometimes you will realize that you ran the wrong script, your script had errors, did something you did not intend, etc. You will want to cancel these scripts in order to preserve computing power and save time
+
+_scancel job_number – cancels an sbatch job on the supercomputer_
+
+* scancel 3876598 – cancels job number 3876598
+
+Jobs can also take user input. If you include $1 in your sbatch script, $1 will be equal to your first input, $2 equal to your second input, etc.
+
+_sbatch script.sh input – runs the script using the given input_
+
+* sbatch run_segmentation.sh ohio – runs the sbatch script run_segmentation.sh with input ohio (most likely will segment images in an ohio folder, depending on how the script is coded)
+
+## File management
+
+File management is one of the most important aspects of effective supercomputer use (and often the most neglected). Compressing unused files, deleting compressed files, and having an organized set of directories helps things stay running smoothly
+
+_fslquota – command to check filespace on the shared folders_
+
+tar commands are used to compress and decompress directories in order to save space. A directory with 100,000 images could be compressed into a tar file that would only take 1 file’s worth of space.
+
+_tar –xvf directory.tar – extracts the files in a tar file and lists the name of each file extracted (good for checking if the command is working properly)_
+
+* tar –xvf 1920_census_seg_img.tar – extracts the files in census_seg_img.tar and lists the name of each file extracted
+
+_tar –cvf directory.tar directory – compresses the files in the directory into a tar file and lists each file that is compressed (good for checking if the command is working properly)_
+
+* tar –cvf 1920_census_seg_img.tar 1920_census_seg_img – compresses the files in census_seg_img into a tar file named 1920_census_seg_img.tar and lists the name of each file compressed
+
+_tar –xf directory.tar – extracts the files in a tar file without listing the name of each file extracted (runs faster)_
+
+* tar –xf 1920_census_seg_img.tar – extracts the files in census_seg_img.tar
+
+_tar –cf directory.tar directory – compresses the files in the directory into a tar file without listing each file that is compressed (runs faster)_
+
+* tar –cf 1920_census_seg_img.tar – compresses the files in census_seg_img into a tar file named 1920_census_seg_img.tar
+
+It is important to note that compressing a file on its own does not conserve space. The files that were compressed must be deleted afterwards. A good pipeline for file compression might look like this:
+
+_tar –cvf 1920_census_seg_img.tar 1920_census_seg_img_
+
+_rm –r 1920_census_seg_img_
+
+The tar file containing the compressed images can be decompressed in order to recover the deleted images
+
+## Other helpful tips
+
+**Other useful tips**
+
+This section contains other useful information in relation to the supercomputer that doesn’t seem to fit in any particular category. If you discover something that you think is useful, please put it here!
+
+**Permissions**
+
+Sometimes you will not be able to move, delete, edit, etc. files because you do not have the correct permissions to do so. Generally, we will want to give full permissions for everyone to edit our files (for convenience, so please be careful), but full permissions is not always the default when creating files.
+
+To check the permission status of all the files in a directory, use the command:
+
+_ls –l – list all files in the directory and provide additional information_
+
+You will see something like the following:
+
+_drwxrwsrwx 98 lojin    fslg_census     36864 Jun 22 14:52 images_
+
+The first portion is the permissions which will contain letters or a dash.
+
+The d stands for directory and indicates if a file is a directory or not
+
+r stands for read, w stands for write, and x stands for execute. The first set of rwx refers to the creator of the file, the second set of three is the permissions for those in the file sharing group and the last set of three refers to others
+
+drwxrw-r—would be a directory that the owner has all permissions, the file sharing group has read and write permissions, and others only have read permissions.
+
+-rwxrwxrwx would be a file that everyone has all permissions to
+
+Following the permissions is the number of files in the directory or a 1 if it is just a file, subdirectories only count as one file (I’m not 100% sure on this one),  the creator of the file, the file sharing group it belongs to, the total number of files in the directory including files in the subdirectory or if it is a file possibly the amount of characters in the file (I’m not 100% sure on this one either), the date and time the file/directory was created, and last the name of the file.
+
+To give permissions to everyone for a file:
+
+_chmod 777 filename – gives all permissions for the selected file_
+
+* chmod 777 directory_prep.py – gives all permissions for directory_prep.py
+
+You can change the numbers to grant certain types of permissions (what the numbers correlate to can be found online if you look up how to use chmod), but for the purposes of the lab, chmod 777 is typically enough for our purposes
+
+**The * Character**
+
+The * character is used as a substitute for all characters and can be used to select a group of files, or all files at once greatly reducing the amount of commands you need to type
+
+_rm slurm*.out – removes all .out files that begin with slurm and end with .out_
+
+_mv *.jpeg ../images – moves all jpeg files into directory images_
+
+_chmod 777 * - give all permissions for all files in the directory_
+
+There are lots of little tricks for file manipulations that involve *. Just think logically and find uses that save time.
+
+## Supercomputer GUI (Visual Supercomputer)
+
+If you are having trouble with the supercomputer, the visual supercomputer might be able to help you complete some basic tasks on the supercomputer. It is also a great way to double check if scripts ran properly because you can see image files.
+
+The visual supercomputer can be accessed through https://viz.rc.byu.edu/ 
+
+You will be asked once again for your username, password, and a duo code.
+
+Once logged in press the blue + in the top left corner of the screen and choose an option to access the supercomputer. MATE and Cinnamon appear to be the easiest to navigate.
+
+From this point, you should be able to navigate the supercomputer in a way similar to using a regular computer.
