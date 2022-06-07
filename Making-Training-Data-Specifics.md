@@ -3,17 +3,17 @@
  
 You can press open or open directory. Open will show photos and open directory will only show folders. I suggest using open directory and navigating to the folder of interest. After opening that folder, and image should pop up and all the files in the folder should show up in the file list (bottom right) like so:
 
-[1]
+![1](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/1.png?raw=true)
 
 When you get to an image you want to label, you press "Create Polygons" and then create a shape around the objects you are interested in. (Do not use "Create Rectangles" as it will cause errors when training the data in Detectron2.) It will end up looking like so:
  
-[2]
+![2](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/2.png?raw=true)
 
 Note for Census Images, we label each column with its number and the header of the image. 
  
 Make sure your labels are consistent and we suggest that under file, you press "save automatically." This will save time so you don't have to press save after every image. Once you are done with an image, you press "Next Image" and the next image should appear. Once an image is labeled, a check mark appears next to the file path for that image. This way you can find where you left off easily by pressing the first image that doesn't have a checkmark.
 
-[3]
+![3](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/3.png?raw=true)
 
 # Using Environments
 
@@ -29,8 +29,10 @@ cd FHSS-JoePriceResearch\papers\current\tree_growth\US\Skagit\skagit_obits\1_Lay
 activate labelme
 python -m labelme
 ```
- 
-*8For Remote Desktop (unsure if this is still accurate)**
+
+![4](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/4.png?raw=true)
+
+**For Remote Desktop (unsure if this is still accurate)**
 ```
 R:
 cd JoePriceResearch\Python\Miniconda\Scripts
@@ -40,7 +42,7 @@ labelme
 
 After pressing enter on that last line, the program opens and should look something like this.
 
-[i]
+![5](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/5.png?raw=true)
 
 UPDATE: Labelme environment on V drive:
 V:\papers\current\tree_growth\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin>conda.bat activate labelme
@@ -60,11 +62,11 @@ Here are a few shortcuts that should help speed up the labeling process:
 # Labelme's Output
 Labelme creates .json files for every labeled image.
 
-[i]
+![6](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/6.png?raw=true)
 
 These json files look something like this. They have the label and give the points in the image where the corners of the polygons are. This is the information detectron2 uses to train a model to predict where these labeled segments are on new images.
 
-[i]
+![7](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/7.png?raw=true)
 
 # The End!
 
@@ -113,13 +115,13 @@ If python is not working, open up the labelme environment and try again.
  
 Polygons with an extra hidden point have a somewhat transparent quality in the location where two points are overlapping.
 
-[i]
+![8](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/8.png?raw=true)
 
 This is easier to see if you use the edit polygon feature and move over the corners of the polygon. An example is given of moving over a corner that does not contain the extra point, and a corner that does. 
  
 Corner without extra point
 
-[i]
+![9](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/9.png?raw=true)
 
 Corner with extra point
 
