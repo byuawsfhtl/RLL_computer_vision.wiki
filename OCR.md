@@ -9,6 +9,8 @@ Essentially all that needs to be done here is to change the file path to the fil
 # Option 2: Lab or Remote Desktop
 Start the environment
 First, we need to enter the correct python environment. Do this by running the command prompt, and typing in the following:
+
+**THE R DRIVE IS NO LONGER IN USE; USE THE V DRIVE**
 ```
 R:
 cd JoePriceResearch\Python\Miniconda\Scripts
