@@ -25,7 +25,7 @@ Navigate to V:\FHSS-JoePriceResearch\papers\current\tree_growth\US\Skagit\skagit
 **For Lab Computers**
 ```
 V:
-cd FHSS-JoePriceResearch\papers\current\tree_growth\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin
+cd \FHSS-JoePriceResearch\papers\current\tree_growth\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin
 activate labelme
 python -m labelme
 ```
@@ -44,20 +44,17 @@ After pressing enter on that last line, the program opens and should look someth
 
 ![5](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/5.png?raw=true)
 
-UPDATE: Labelme environment on V drive:
-V:\papers\current\tree_growth\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin>conda.bat activate labelme
-> labelme
 
 # Helpful Labelme Shortcuts
 Here are a few shortcuts that should help speed up the labeling process:
  
-**Ctrl + n:** Same as selecting "Create Polygons"
-**Ctrl + j:** Allows you to edit existing polygons. (Use Ctrl + n to go back to making polygons or reselect "Create Polygons" from the sidebar)
-**Ctrl + z:** Undo your last action.
-**Ctrl - :** Zoom out. (You can also scroll back on your mouse wheel while pressing Ctrl)
-**Ctrl + :** Zoom in. (You can also scroll forward on your mouse wheel while pressing Ctrl)
-**d:** Move to the next image.
-**a:** Move to the previous image.
+- **Ctrl + n:** Same as selecting "Create Polygons"
+- **Ctrl + j:** Allows you to edit existing polygons. (Use Ctrl + n to go back to making polygons or reselect "Create Polygons" from the sidebar)
+- **Ctrl + z:** Undo your last action.
+- **Ctrl - :** Zoom out. (You can also scroll back on your mouse wheel while pressing Ctrl)
+- **Ctrl + :** Zoom in. (You can also scroll forward on your mouse wheel while pressing Ctrl)
+- **d:** Move to the next image.
+- **a:** Move to the previous image.
 
 # Labelme's Output
 Labelme creates .json files for every labeled image.
@@ -125,7 +122,7 @@ Corner without extra point
 
 Corner with extra point
 
-[i]
+![10](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/10.png?raw=true)
 
 Even in the corner without the extra point, it is easier to identify which corner has an extra point.
  
