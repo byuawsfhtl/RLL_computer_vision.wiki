@@ -2,6 +2,11 @@
 
 (MAKE SURE TO NAME IT!) 
 
+[1880_surenames_predicts.csv](https://github.com/Record-Linking-Lab/computer-vision/files/9115245/1880_surenames_predicts.csv)
 
 [1910_ages_preds.csv](https://github.com/Record-Linking-Lab/computer-vision/files/9115129/1910_ages_preds.csv)
  
+[surenames(1910).csv](https://github.com/Record-Linking-Lab/computer-vision/files/9115244/surenames.1910.csv)
+
+[Grant's output (1940_county).csv](https://github.com/Record-Linking-Lab/computer-vision/files/9115247/Grant.s.output.1940_county.csv)
+
