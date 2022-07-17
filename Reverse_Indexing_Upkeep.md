@@ -10,29 +10,22 @@ Download 'finished-' and 'ri- files' (if there) and put them in: V:\FHSS-JoePric
 
 reverse_indexing_results\python_files\RI_Pipeline.py  
 
-Adjust variables for how sensitive/specific you would like the finished products to be, as well as new names of the files.  
+(Adjust variables for how sensitive/specific you would like the finished products to be, as well as new names of the files.)
 
-- Outputs should be:  
+**Outputs should be:  **
 
-Training CSV (not finished-still needs images)  
+- Training CSV (not finished-still needs images)  
+     - This should include dummies for if there was a (-3,-1,1, or 3) in v_5 (that indicates how well the program did at identifying the word)  
+- CSV containing the list of images that are 100% correct 
+     - This list of words will be taken out of the website because they are finished. 
+- CSV containing the list of images that are 100% incorrect  
+     - This list of words will be removed until the model is updated and then re-inserted.  
+- CSV containing a list of words that the model is good at recognizing (80%-95% accuracy?)  
+- CSV containing a list of words that the model is bad at recognizing (0-5% accuracy (depending on how much we want to account for behavioral economic mistakes)  
 
-This should include dummies for if there was a (-3,-1,1, or 3) in v_5 (that indicates how well the program did at identifying the word)  
+THEN: Pair the training data with the images: Program?  
 
-CSV containing the list of images that are 100% correct 
-
- This list of words will be taken out of the website because they are finished. 
-
- CSV containing the list of images that are 100% incorrect  
-
- This list of words will be removed until the model is updated and then re-inserted.  
-
- CSV containing a list of words that the model is good at recognizing (80%-95% accuracy?)  
-
- CSV containing a list of words that the model is bad at recognizing (0-5% accuracy (depending on how much we want to account for behavioral economic mistake)  
-
-Pair the training data with the images: Program?  
-
-Hopefully this is finished (come up with automated way to do this)  
+Hopefully, this is finished (When it is, come up with an automated way to do this)  
 
 Odds are, we will have to upload everything to the supercomputer for Denmark. 
 
@@ -40,20 +33,16 @@ Odds are, we will have to upload everything to the supercomputer for Denmark.
 
 Denmark: Finished training data set containing: [FILE PATH IN SUPERCOMPUTER] 
 
-image .tar 
-
-training.csv  
+- image .tar 
+- training.csv  
 
 BYU reverse indexing dudes:  
 
-Handwriting Training Data (same that Denmark gets) if they would like it 
-
-CSV’s with info on pictures that the algorithm doesn’t need to keep looking at 
-
-as well as CVS of words that the algorithm is very accurate at recognizing (95% accurate? Example: M vs F, the number 0 etc.).  
+- Handwriting Training Data (same that Denmark gets) if they would like it 
+- CSV’s with info on pictures that the algorithm doesn’t need to keep looking at 
+- as well as CVS of words that the algorithm is very accurate at recognizing (95% accurate? Example: M vs F, the number 0 etc.).  
 
 # Wait for more Dropbox files to be sent over! (potentially remind the CS lab to create those if you haven't heard from them in 30+ days)  
-
  
 
 # Overarching Goal:  
