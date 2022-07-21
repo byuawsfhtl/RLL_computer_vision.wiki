@@ -12,7 +12,7 @@
 
 [surenames(1910).csv](https://github.com/Record-Linking-Lab/computer-vision/files/9115244/surenames.1910.csv)
 
-[Grant's output (1940_county).csv](https://github.com/Record-Linking-Lab/computer-vision/files/9115247/Grant.s.output.1940_county.csv)
+[Grant's output (1910_county).csv](https://github.com/Record-Linking-Lab/computer-vision/files/9115247/Grant.s.output.1940_county.csv)
 
 
 
