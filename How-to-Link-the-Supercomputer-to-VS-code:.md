@@ -4,21 +4,19 @@
 
 3. Then, go to the new "Remote Explorer" icon on the left sidebar and then click the "+" icon next to "ssh targets". 
 
-4. log into the supercomputer as you would on Terminal with schoolID7@ssh.rc.byu.edu
+4. log into the supercomputer as you would on Terminal with "ssh schoolID7@ssh.rc.byu.edu"
 
-5. Hit enter on the next drop-down menu (C:\Users\schoolID7\ssh\config)
+5. Hit enter on the next drop-down menu (C:\Users\schoolID7\ssh\config) and Hit Connect on the next popup menu. 
 
-6. Hit Connect on the next popup menu. 
+6. Go back and hit the "new window" icon next to ssh.rc.byu.edu and a new window will pop up. 
 
-7. Go back and hit the "new window" icon next to ssh.rc.byu.edu and a new window will pop up. 
-
-8. Select Linux if it asks what interface you would like to use
+7. Select Linux if it asks what interface you would like to use
   
-9. (something else might happen in here where it asks for your password and duo security, just give it what it wants. If it crashes, close VS code and start again) 
+8. (something else might happen in here where it asks for your password and duo security, just give it what it wants. If it crashes, close VS code and start again) 
 
-10. Hit open folder like you would mount a regular file, and hit enter again if it prompts for the file path. Then type in your password and duo security code. 
+9. Hit open folder like you would mount a regular file, and hit enter again if it prompts for the file path. Then type in your password and duo security code. 
 
-11. Trust all the authors 
+10. Trust all the authors 
 
 And bobs your uncle, you should be in! 
 
