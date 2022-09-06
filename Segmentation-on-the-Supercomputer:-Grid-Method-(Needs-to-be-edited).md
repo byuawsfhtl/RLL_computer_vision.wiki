@@ -82,7 +82,7 @@ Some examples of what your scripts might look like after editing end:
 * census_1870_segment.py (example of project_segment.py)
 * census_1870_segment.sh (example of segment.sh)
 # TODO: EDIT THIS PARAGRAPH
-These files can be found in the Files section in Microsoft Teams, in the segmentation folder. You can download them by clicking on the three dots next to the name of the file. You can also view the file by clicking on its name. 
+These files can be found in the Code section on this GitHub page. Download the files under "Segmentation Files".
 
 Alternatively, you can use the cp command on the supercomputer to copy an existing file to a new location. You can also copy existing files to use as a base, and then edit them on the supercomputer.
 cp location/of_old_file/filename.end location/you_want/
