@@ -1,5 +1,5 @@
 # Tesseract
-This is a really popular OCR engine. It works on images of printed text. Tesseract will also do a small amount of segmentation for predictable formats.
+This is a really popular OCR (optical character recognition) engine. It works on images of printed text. Tesseract will also do a small amount of segmentation for predictable formats.
 
 ## Setup
 To use tesseract, you'll need to run the following
