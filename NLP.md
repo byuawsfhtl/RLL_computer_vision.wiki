@@ -1,1 +1,1 @@
-[There's another GitHub page](https://github.com/haltosan/RA-python-tools/wiki) for NLP/OCR tools that some of us had used for past projects. The wiki has pages for regex, etc. The code section has some tools used in the lab before with general text analysis/processing.
+[There's another GitHub page](https://github.com/haltosan/RA-python-tools/wiki) for NLP/OCR tools that some of us had used for past projects. The wiki has pages for regex, tools documentation, etc. The code section has some tools used in the lab before with general text analysis/processing.
