@@ -69,3 +69,6 @@ alias tesseract="~/fsl_groups/fslg_JoePriceResearch/compute/tools/tesseract/5.2.
 ```
 
 If there are other issues, reach out on slack.
+
+## Additional resources
+Tesseract has a good [documentation page](https://tesseract-ocr.github.io/tessdoc/) that dive into how to create user word files, user pattern files, more troubleshooting, etc.
