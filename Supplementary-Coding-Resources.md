@@ -19,8 +19,9 @@ Additionally, try [Grepper](https://chrome.google.com/webstore/detail/grepper/am
 ## Cheatsheet Quicklinks
 
 - [Python for Data Science Cheatsheet](https://drive.google.com/file/d/1NXtOYCHoOAEM2tsUKtIcDMLIYZNr9P1D/view?usp=sharing)
-- [Pandas Cheatsheet](https://drive.google.com/file/d/15wy0oyg13ciAimeFT70TC8-zXLzxhivs/view?usp=sharing)
 
+- [Pandas Cheatsheet](https://drive.google.com/file/d/15wy0oyg13ciAimeFT70TC8-zXLzxhivs/view?usp=sharing)
+- [Pandas Data Wrangling Cheatsheet](https://drive.google.com/file/d/1BcAiZ2gkMehmOz83kxiN595kTi_ZbOG0/view?usp=sharing)
 
 - [Stata to Python Translation Cheatsheet](https://drive.google.com/file/d/1DjT8usHLxUDsDWsWJiagZyx801PQEUzo/view?usp=sharing)
 - [Stata Cheatsheet](https://drive.google.com/file/d/18cit9-Dc-s3lrTOs-liDXnAqp1yrRqoh/view?usp=sharing)
