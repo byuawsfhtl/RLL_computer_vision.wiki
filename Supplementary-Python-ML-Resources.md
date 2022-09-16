@@ -1,12 +1,12 @@
 # Supplementary Resources
 ## General Information, readings, cheatsheets and comprehensive manuals
-1. [Python](https://drive.google.com/drive/folders/1liCss1Ka7fbDzGsagztD7SB19CUcEWHS?usp=sharing)
-2. [Stata](https://drive.google.com/drive/folders/1htASCfKZhsp3sxIuugcRI5kAl_g3SdOd?usp=sharing)
-3. [SQL](https://drive.google.com/drive/folders/1Ai4l7_vCZb47Sjmn1BNIAPXiIPXBeQEX?usp=sharing)
-4. [OpenCV](https://drive.google.com/drive/folders/19Ek9zPlm__tvj0K1VjZ-QALmca3UeSSf?usp=sharing) (image processing in Python)
-5. [ML](https://drive.google.com/drive/folders/1PebEJSvVUGXDtCUylnDtHNjQYn7alhXk?usp=sharing)
-6. [Econometrics](https://drive.google.com/drive/folders/1vLdK7MH_6kSW6YU539v32yCBe3mi0LZN?usp=sharing)
-7. [Miscellaneous topics in data science](https://drive.google.com/drive/folders/10R_IDObxquhhacKxDcpZUutDGZD-wvAX?usp=sharing)
+- [Python](https://drive.google.com/drive/folders/1liCss1Ka7fbDzGsagztD7SB19CUcEWHS?usp=sharing)
+- [Stata](https://drive.google.com/drive/folders/1htASCfKZhsp3sxIuugcRI5kAl_g3SdOd?usp=sharing)
+- [SQL](https://drive.google.com/drive/folders/1Ai4l7_vCZb47Sjmn1BNIAPXiIPXBeQEX?usp=sharing)
+- [OpenCV](https://drive.google.com/drive/folders/19Ek9zPlm__tvj0K1VjZ-QALmca3UeSSf?usp=sharing) (image processing in Python)
+- [ML](https://drive.google.com/drive/folders/1PebEJSvVUGXDtCUylnDtHNjQYn7alhXk?usp=sharing)
+- [Econometrics](https://drive.google.com/drive/folders/1vLdK7MH_6kSW6YU539v32yCBe3mi0LZN?usp=sharing)
+- [Miscellaneous topics in data science](https://drive.google.com/drive/folders/10R_IDObxquhhacKxDcpZUutDGZD-wvAX?usp=sharing)
 
 These resources are accumulated resources pulled from public posts on LinkedIn groups *[Machine Learning Community](https://www.linkedin.com/groups/961087/)* and *[Learn Statistics Through Practice](https://www.linkedin.com/in/learn-statistics-through-practice-5a31a7b1)*. They are shared publicly from their respective authors (included in each document) and screened before being added to the repository. Notwithstanding, please do not share these documents or the associated repository links beyond the lab.
 
