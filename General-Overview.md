@@ -29,7 +29,9 @@ After logging on the first time, you will simply need to select "Remote Desktop 
 
 # Some training videos
 These videos are from past instructional zoom meetings. They may be helpful in figuring out how different parts of the lab work.
- 
+
+you can also find various resources for coding help in the [Supplementary Coding Resources](https://github.com/Record-Linking-Lab/computer-vision/wiki/Supplementary-Coding-Resources) page in this wiki.
+
 https://byu.zoom.us/rec/share/6ku7w8nkh0tsxNQCq2aZHft5s2vTOoEhXSZVFQmoNlWP3NEzyhNhOtfKwLXSXKo-.-f2VYVWnfzV2aND-
 Passcode: k=4C6+Nu
  
