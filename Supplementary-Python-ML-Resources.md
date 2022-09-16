@@ -1,5 +1,5 @@
 # Supplementary Resources
-## General Information, readings, cheatsheets and comprehensive manuals for:
+## General Information, readings, cheatsheets and comprehensive manuals
 1. [Python](https://drive.google.com/drive/folders/1liCss1Ka7fbDzGsagztD7SB19CUcEWHS?usp=sharing)
 2. [Stata](https://drive.google.com/drive/folders/1htASCfKZhsp3sxIuugcRI5kAl_g3SdOd?usp=sharing)
 3. [SQL](https://drive.google.com/drive/folders/1Ai4l7_vCZb47Sjmn1BNIAPXiIPXBeQEX?usp=sharing)
@@ -16,7 +16,7 @@ Additionally, try [Grepper](https://chrome.google.com/webstore/detail/grepper/am
 
 <img width="660" alt="Screen Shot 2022-09-16 at 3 25 26 PM" src="https://user-images.githubusercontent.com/105737771/190774974-2c7e2e4e-a95b-4d3c-a4e2-452ceff0950e.png">
 
-## Quicklinks: 
+## Cheatsheet Quicklinks
 
 - [Python for Data Science Cheatsheet](https://drive.google.com/file/d/1NXtOYCHoOAEM2tsUKtIcDMLIYZNr9P1D/view?usp=sharing)
 - [Pandas Cheatsheet](https://drive.google.com/file/d/15wy0oyg13ciAimeFT70TC8-zXLzxhivs/view?usp=sharing)
