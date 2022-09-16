@@ -10,8 +10,8 @@
 
 These resources are accumulated resources pulled from public posts on LinkedIn groups *[Machine Learning Community](https://www.linkedin.com/groups/961087/)* and *[Learn Statistics Through Practice](https://www.linkedin.com/in/learn-statistics-through-practice-5a31a7b1)*. They are shared publicly from their respective authors (included in each document) and screened before being added to the repository. Notwithstanding, please do not share these documents or the associated repository links beyond the lab.
 
-## New Amazing Chrome Extension for Developers
-Additionally, try [Grepper](https://chrome.google.com/webstore/detail/grepper/amaaokahonnfjjemodnpmeenfpnnbkco?hl=en) which is a free Google Chrome extension that allows you to add common code snippets to appear at the top of your Google search page so that you don't have to shuffle through blogs and pages of StackExchange or GeektoGeek when you use Google to research a code problem. When other programmers search a similar problem and save a code snippet, it is automatically added for all users. It is essentially a crowdsourced repository of common problems. 
+## Grepper Chrome Extension for Developers
+Try [Grepper](https://chrome.google.com/webstore/detail/grepper/amaaokahonnfjjemodnpmeenfpnnbkco?hl=en), a free Google Chrome extension that allows you to add common code snippets to appear at the top of your Google search page so that you don't have to shuffle through blogs and pages of StackExchange or GeektoGeek when you use Google to research a code problem. When other programmers search a similar problem and save a code snippet, it is automatically added for all users. It is essentially a crowdsourced repository of solutions to common problems. 
 
 
 <img width="660" alt="Screen Shot 2022-09-16 at 3 25 26 PM" src="https://user-images.githubusercontent.com/105737771/190774974-2c7e2e4e-a95b-4d3c-a4e2-452ceff0950e.png">
