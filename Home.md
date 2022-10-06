@@ -30,3 +30,7 @@ V Drive paths:
 | Path | Description |
 | --- | --- |
 | V:\lab_items\HWR_predictions.mp4 | A video demonstrating how to use Demark's HWR models that they build |
+
+Cool links:
+
+[AI models and datasets for training (hugging face)](https://huggingface.co/)
