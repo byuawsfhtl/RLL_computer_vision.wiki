@@ -6,7 +6,7 @@ Please add pages for anything that could be useful for other people on the team.
 
 ~/ Indicates a path from your home directory (/fslhome/_username_)
 
-Supercomputer paths:
+## Supercomputer paths:
 | Path | Description |
 | --- | --- |
 | ~/fsl_groups/fslg_census/compute/projects/Mexico_Census | Home path of Mexico Census project |
@@ -26,11 +26,11 @@ Supercomputer paths:
 | ~/fsl_groups/fslg_census1940/compute/denmark_hwr/predict-packages | Torben's predict packages (1940 Census); models for age, birthplace, country, first name, gender, incorporated place, last name, race, relationship, state |
 
 
-V Drive paths:
+## V Drive paths:
 | Path | Description |
 | --- | --- |
 | V:\lab_items\HWR_predictions.mp4 | A video demonstrating how to use Demark's HWR models that they build |
 
-Cool links:
+## Cool links:
 
 [AI models and datasets for training (hugging face)](https://huggingface.co/)
