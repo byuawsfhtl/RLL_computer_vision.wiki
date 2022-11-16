@@ -1,4 +1,4 @@
-# Train a Model
+# Train a Segmentation Model
 We use Detectron2 to learn from the training data we create to be able to predict where the labeled things are in new images. We typically use Detectron2 on Google Colab, and move the trained model onto the BYU supercomputer.
 
 # Make Training Data 
