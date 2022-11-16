@@ -16,4 +16,5 @@ If you're using Windows, open up the "Remote Desktop Connection" application. Cl
 Currently, under the "General" tab, the computer to connect to is "FHSS-CS2". This has changed in the past, so I suspect it could change again. Email Dr. Price or ask in the slack if the connection isn't working as it should.
 
 ## Notes
-You'll have to login at several points to access the remote desktop. With most of the logins, you'll also be given a push on DUO to authenticate. Make sure you don't miss a DUO push because it will stop the connection with a message similar to "You don't have access to this resource". You do, just make sure you are checking your phone.
+You'll have to login at several points to access the remote desktop. With most of the logins, you'll also be given a push on DUO to authenticate. Make sure you don't miss a DUO push because it will stop the connection with a message similar to "You don't have access to this resource". You likely do, just make sure you are checking your phone.
+If you are having issues you can't solve, submit a help request at [fhsscomputing.byu.edu](http://fhsscomputing.byu.edu/).
