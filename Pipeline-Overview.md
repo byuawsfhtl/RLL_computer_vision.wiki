@@ -11,21 +11,7 @@ We typically use environments running Detectron2 on the BYU supercomputer to seg
 We then use Machine Learning to do HWR of the segments we get from Detectron2 if they are handwritten, or OCR if the record is printed. A portion of this is done by the Denmark team. However, we often take part in creating training data by indexing the data that will be used to train the model.
 
 # How to access the remote desktop / lab computers
-You will need to get approval from Dr. Price to be able to have access to the remote desktop/ lab computers. Send him an email with your netID and he should be able to get you access. When getting access to the remote desktop for the first time:
-1. Under the start bar search for "Remote Desktop Connection" and open the app. 
-2. Press "show options" and under Computer enter "fhss-computeserver". Under User Name enter BYU\your_netid
-3. Click "Advanced" on the menu bar and then "Settings"
-4. Check the box labeled "Use these RD gateway server settings" and under Server Name enter "[rdgw.byu.edu](http://rdgw.byu.edu/)" Uncheck the box that says "Bypass RD server gateway for local addresses"
-5. Click "OK" and then "Connect" 
-6. In the new window enter BYU\your_netid under username and your BYU password under password
-7. CHECK YOUR PHONE FOR A DUO PUSH. If you wait too long to approve the duo request the connection will fail and it won't say why. 
-8. Enter your BYU password one more time
-
-Congratulations, you've connected! If, after approving the DUO request and entering your password the last time, you get a message that says "The connection failed because you are not an authorized user" double check with Dr. Price to get yourself added to the remote desktop.
-
-If issues continue to persist go to [fhsscomputing.byu.edu](http://fhsscomputing.byu.edu/) and submit a help request.
-
-After logging on the first time, you will simply need to select "Remote Desktop Connection" and select "fhss-computeserver" from the list of computers.  Hit connect, approve the duo request, and you should be good.
+See the [wiki article](https://github.com/Record-Linking-Lab/computer-vision/wiki/Remote-Desktop) for how to get that connection setup.
 
 # Some training videos
 These videos are from past instructional zoom meetings. They may be helpful in figuring out how different parts of the lab work. You can also find various resources for coding help in the [Supplementary Coding Resources](https://github.com/Record-Linking-Lab/computer-vision/wiki/Supplementary-Coding-Resources) page in this wiki.
