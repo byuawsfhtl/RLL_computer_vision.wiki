@@ -24,7 +24,7 @@ Please add pages for anything that could be useful for other people on the team.
 | ~/fsl_groups/fslg_census/compute/data_raw/fs_us_census_1940/records | 1940 Census raw data |
 | ~/fsl_groups/fslg_census1940/compute/imgs/segmented/snippets | 1940 Census snippets |
 | ~/fsl_groups/fslg_census1940/compute/denmark_hwr/predict-packages | Torben's predict packages (1940 Census); models for age, birthplace, country, first name, gender, incorporated place, last name, race, relationship, state |
-| ~/fsl_groups/fslg_handwriting/compute/ww_project/hwr/hwr | BYU's general handwriting model |
+| ~/fsl_groups/fslg_handwriting/compute/ww_project/hwr/hwr | Wilford Woodruf handwriting model |
 
 
 ## V Drive paths:
