@@ -1,3 +1,5 @@
+**This page has moved to [OCR](https://github.com/Record-Linking-Lab/computer-vision/wiki/OCR/_edit#tesseract-on-the-supercomputer) and will be deleted soon**
+
 # Tesseract
 This is a really popular OCR (optical character recognition) engine. It works on images of printed text. Tesseract will also do a small amount of segmentation for predictable formats.
 
