@@ -1,5 +1,5 @@
-*Tesseract on the Supercomputer* has been moved to [OCR](https://github.com/Record-Linking-Lab/computer-vision/wiki/OCR#installing-tesseract)
-*How to mount the Supercomputer onto VS code* has been moved to [Supercomputer basics](https://github.com/Record-Linking-Lab/computer-vision/wiki/Supercomputer-Basics#mounting-the-supercomputer-onto-vs-code)
+*Tesseract on the Supercomputer* has been moved to [OCR](https://github.com/Record-Linking-Lab/computer-vision/wiki/OCR#installing-tesseract) 
+<br>*How to mount the Supercomputer onto VS code* has been moved to [Supercomputer Basics](https://github.com/Record-Linking-Lab/computer-vision/wiki/Supercomputer-Basics#mounting-the-supercomputer-onto-vs-code)
 
 ## Welcome
 
