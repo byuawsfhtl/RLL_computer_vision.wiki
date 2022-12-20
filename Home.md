@@ -1,10 +1,30 @@
 ## Welcome
-Welcome to the computer-vision wiki!
+
+[skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home/_edit#supercomputer-paths)
+<br>[skip to Vdrive paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home/_edit#v-drive-paths)  
+<br>**Welcome to the computer-vision wiki!**
 
 This wiki shares knowledge for everything you will need to succeed on our team and beyond. You can navigate the sidebar to find information on whatever topic you need. If you don't see a page for a topic you think would be helpful, feel free to add it!
 
-If you are new to the team or want to build up programming or ML skills, there are tutorials, cheat sheets, and readings on the [Getting Started](https://github.com/Record-Linking-Lab/computer-vision/wiki/Getting-Started) page. 
+If you are new to the team or want to build up fundamental programming or ML skills, there are tutorials, cheat sheets, and readings on the [Getting Started](https://github.com/Record-Linking-Lab/computer-vision/wiki/Getting-Started) page. 
 
+Below are paths to the data for our current projects. 
+
+## Using GitHub and the RLL Organization
+
+If you are not familiar with using git or GitHub, review this [quickstart](https://docs.github.com/en/get-started/quickstart/hello-world) or this [post](https://www.freecodecamp.org/news/git-and-github-for-beginners/) for CLI. If videos are more your thing, watch this [YouTube tutorial](https://www.youtube.com/watch?v=iv8rSLsi1xo). Many IDEs have native version control compatible with GitHub.
+
+When you start a new project or continue a current project, please use repositories in the [computer-vision team](https://github.com/orgs/Record-Linking-Lab/teams/computer-vison/repositories) (not the [RLL organization](https://github.com/Record-Linking-Lab) or the repository housing this wiki) and push your changes to a branch there if at all possible. This allows other RAs to access the code, see your changes, and make their own contributions in a centralized location that saves space in the Vdrive and the supercomputer. It is also much clearer what work is done and what work needs to be finished when there are turnovers of RAs. 
+
+If you don't have access to the team for some reason, please contact [ethanhsimmons@gmail.com](mailto:ethanhsimmons@gmail.com) to be added. 
+
+When creating a repository, please add a **README.md** that describes the project, its goals, and locations for data. Nothing fancy, but it should effectively present the project. 
+
+### Suggested GitHub tools
+- **Issues:** if there is a specific problem you are working on or find a bug in the code, you can add an issue to let anyone interested in that project know of the problem. There is space for conversations about it and someone who might be more experienced with the problem could get to it quicker than if we talk about it in a team meeting. 
+- **Projects:** your issues can be added to a project (or project steps added as issues) to help streamline assignments for each project. In the image below we get an idea of what has been done on the project and what is left to do so that other RAs have a sense of what you are doing. It is also helpful when you are setting goals for each stage in a project. 
+
+<img width="604" alt="Screenshot 2022-12-20 at 1 46 55 PM" src="https://user-images.githubusercontent.com/105737771/208764310-969624b1-243b-463a-a866-2311159c4044.png"> 
 
 
 ---
