@@ -2,8 +2,8 @@
 
 ## Welcome
 
-[skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home/_edit#supercomputer-paths)
-<br>[skip to Vdrive paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home/_edit#v-drive-paths)  
+[skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home#supercomputer-paths)
+<br>[skip to Vdrive paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home#v-drive-paths)  
 <br>**Welcome to the computer-vision wiki!**
 
 This wiki shares knowledge for everything you will need to succeed on our team and beyond. You can navigate the sidebar to find information on whatever topic you need. If you don't see a page for a topic you think would be helpful, feel free to add it!
