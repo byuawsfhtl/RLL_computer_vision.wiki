@@ -1,6 +1,6 @@
 *Tesseract on the Supercomputer* has been moved to [OCR](https://github.com/Record-Linking-Lab/computer-vision/wiki/OCR#installing-tesseract) 
-<br>*How to mount the Supercomputer onto VS code* has been moved to [Supercomputer Basics](https://github.com/Record-Linking-Lab/computer-vision/wiki/Supercomputer-Basics#mounting-the-supercomputer-onto-vs-code)
-
+<br>*How to mount the Supercomputer onto VS code* has been moved to [Supercomputer Basics](https://github.com/Record-Linking-Lab/computer-vision/wiki/Supercomputer-Basics#mounting-the-supercomputer-onto-vs-code) 
+<br>*Making Training Data Specifics* has been moved to [Creating Training Data](https://github.com/Record-Linking-Lab/computer-vision/wiki/Creating-Training-Data#using-labelme)
 ## Welcome
 
 [skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki#supercomputer-paths)
