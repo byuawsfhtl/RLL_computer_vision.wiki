@@ -1,6 +1,11 @@
+## Welcome
 Welcome to the computer-vision wiki!
 
-Please add pages for anything that could be useful for other people on the team.
+This wiki shares knowledge for everything you will need to succeed on our team and beyond. You can navigate the sidebar to find information on whatever topic you need. If you don't see a page for a topic you think would be helpful, feel free to add it!
+
+If you are new to the team or want to build up programming or ML skills, there are tutorials, cheat sheets, and readings on the [Getting Started](https://github.com/Record-Linking-Lab/computer-vision/wiki/Getting-Started) page. 
+
+
 
 ---
 
