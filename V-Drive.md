@@ -1,6 +1,24 @@
-# Remote Desktop
-For those of that are working remotely, we have the supercomputer (which is accessible anywhere) and the remote desktop to access the V: drive. To connect to the remote desktop, you'll need a few things.
 
+We work in two primary spaces, the supercomputer, which is accessible anywhere, and the Vdrive. The Vdrive can be accessed on the lab computers or through a remote desktop. 
+
+# Mapping the Vdrive to a Lab Computer
+
+## File explorer method
+
+When the V drive doesn't show up on a lab computer, add it by opening a file explorer, going to "This PC." Go to the Computer tab and select "Map Network Drive." Select V from the dropdown menu and enter the following path:
+
+\\\DFS1\FHSS\NAS(V)
+
+Once it is mapped, if you do not have access, email Dr. Price to grant you permission to access it.
+
+
+## Command line method
+
+Type the following command into a command prompt: `net use V: \\DFS1\FHSS\NAS(V)`
+
+# Access Vdrive remotely
+
+To connect to the remote desktop, you'll need a few things.
 1. Permissions (granted by emailing Dr. Price)
 2. BYU's global protect VPN
 3. RDGW server
