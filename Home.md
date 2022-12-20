@@ -28,7 +28,8 @@ When creating a repository, please add a **README.md** that describes the projec
 
 ### Suggested GitHub tools
 - **Issues:** if there is a specific problem you are working on or find a bug in the code, you can add an issue to let anyone interested in that project know of the problem. There is space for conversations about it and someone who might be more experienced with the problem could get to it quicker than if we talk about it in a team meeting. 
-- **Projects:** your issues can be added to a project (or project steps added as issues) to help streamline assignments for each project. In the image below we get an idea of what has been done on the project and what is left to do so that other RAs have a sense of what you are doing. It is also helpful when you are setting goals for each stage in a project. 
+- **Projects:** your issues can be added to a project (or project steps added as issues) to help streamline assignments for each project. In the image below we get an idea of what has been done on the project and what is left to do so that other RAs have a sense of what you are doing. It is also helpful when you are setting goals for each stage of a project. 
+- **Codespaces** are integrated IDEs in GitHub that allow you to develop code with less interaction with an environment. You can run Jupyter, Django, and others straight from GitHub. This is good if you don't have resources on your computer for your project.
 
 <img width="604" alt="Screenshot 2022-12-20 at 1 46 55 PM" src="https://user-images.githubusercontent.com/105737771/208764310-969624b1-243b-463a-a866-2311159c4044.png"> 
 
