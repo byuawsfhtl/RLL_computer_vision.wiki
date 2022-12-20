@@ -2,7 +2,7 @@
 
 ## Welcome
 
-[skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home#supercomputer-paths)
+[skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki#supercomputer-paths)
 <br>[skip to Vdrive paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home#v-drive-paths)  
 <br>**Welcome to the computer-vision wiki!**
 
