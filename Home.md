@@ -1,3 +1,5 @@
+*Tesseract on the Supercomputer* has been moved to [OCR](https://github.com/Record-Linking-Lab/computer-vision/wiki/OCR#installing-tesseract)
+
 ## Welcome
 
 [skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki/Home/_edit#supercomputer-paths)
