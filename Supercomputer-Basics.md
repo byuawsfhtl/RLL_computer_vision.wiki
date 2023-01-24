@@ -336,15 +336,15 @@ _sbatch script.sh – runs the sbatch shell script_
 
 After running an sbatch script you will be given a job number that will help you get information on the status of the script you are running
 
-_squeue –u username – returns the job number and status of all the jobs you are running_
+`_squeue –u username` – returns the job number and status of all the jobs you are running_
 
-* squeue –u lojin – returns the job number and status of all jobs that user lojin is running
+* `squeue –u lojin` – returns the job number and status of all jobs that user lojin is running
 
 Sometimes you will realize that you ran the wrong script, your script had errors, did something you did not intend, etc. You will want to cancel these scripts in order to preserve computing power and save time
 
-_scancel job_number – cancels an sbatch job on the supercomputer_
+`_scancel job_number` – cancels an sbatch job on the supercomputer_
 
-* scancel 3876598 – cancels job number 3876598
+* `scancel 3876598` – cancels job number 3876598
 
 Jobs can also take user input. If you include $1 in your sbatch script, $1 will be equal to your first input, $2 equal to your second input, etc.
 
@@ -356,31 +356,32 @@ _sbatch script.sh input – runs the script using the given input_
 
 File management is one of the most important aspects of effective supercomputer use (and often the most neglected). Compressing unused files, deleting compressed files, and having an organized set of directories helps things stay running smoothly
 
-_fslquota – command to check filespace on the shared folders_
+`_fslquota` – command to check filespace on the shared folders_
 
 tar commands are used to compress and decompress directories in order to save space. A directory with 100,000 images could be compressed into a tar file that would only take 1 file’s worth of space.
 
-_tar –xvf directory.tar – extracts the files in a tar file and lists the name of each file extracted (good for checking if the command is working properly)_
+`_tar –xvf directory.tar` – extracts the files in a tar file and lists the name of each file extracted (good for checking if the command is working properly)_
 
-* tar –xvf 1920_census_seg_img.tar – extracts the files in census_seg_img.tar and lists the name of each file extracted
+* `tar –xvf 1920_census_seg_img.tar – extracts the files in census_seg_img.tar and lists the name of each file extracted`
 
-_tar –cvf directory.tar directory – compresses the files in the directory into a tar file and lists each file that is compressed (good for checking if the command is working properly)_
+`_tar –cvf directory.tar directory` – compresses the files in the directory into a tar file and lists each file that is compressed (good for checking if the command is working properly)_
 
-* tar –cvf 1920_census_seg_img.tar 1920_census_seg_img – compresses the files in census_seg_img into a tar file named 1920_census_seg_img.tar and lists the name of each file compressed
+* `tar –cvf 1920_census_seg_img.tar` 1920_census_seg_img – compresses the files in census_seg_img into a tar file named 1920_census_seg_img.tar and lists the name of each file compressed
 
-_tar –xf directory.tar – extracts the files in a tar file without listing the name of each file extracted (runs faster)_
+`_tar –xf directory.tar` – extracts the files in a tar file without listing the name of each file extracted (runs faster)_
 
-* tar –xf 1920_census_seg_img.tar – extracts the files in census_seg_img.tar
+* `tar –xf 1920_census_seg_img.tar` – extracts the files in census_seg_img.tar
 
-_tar –cf directory.tar directory – compresses the files in the directory into a tar file without listing each file that is compressed (runs faster)_
+`_tar –cf directory.tar directory` – compresses the files in the directory into a tar file without listing each file that is compressed (runs faster)_
 
-* tar –cf 1920_census_seg_img.tar – compresses the files in census_seg_img into a tar file named 1920_census_seg_img.tar
+* `tar –cf 1920_census_seg_img.tar` – compresses the files in census_seg_img into a tar file named 1920_census_seg_img.tar
 
 It is important to note that compressing a file on its own does not conserve space. The files that were compressed must be deleted afterwards. A good pipeline for file compression might look like this:
-
+```
 _tar –cvf 1920_census_seg_img.tar 1920_census_seg_img_
 
 _rm –r 1920_census_seg_img_
+```
 
 The tar file containing the compressed images can be decompressed in order to recover the deleted images
 
