@@ -1,6 +1,3 @@
-## Creating [Monthly] Training Data 
-
-
 # Upload files to Reverse Indexing
 [How to Upload Data to Reverse Indexing.pdf](https://github.com/Record-Linking-Lab/computer-vision/files/10512723/How.to.Upload.Data.to.Reverse.Indexing.pdf)
 
