@@ -1,3 +1,6 @@
+# BYU Handwriting recognition model Video
+[Tutorial](https://youtu.be/RoyFWSzftfI)
+
 # Train a Segmentation Model
 We use Detectron2 to learn from the training data we create to be able to predict where the labeled things are in new images. We typically use Detectron2 on Google Colab, and move the trained model onto the BYU supercomputer.
 
@@ -25,3 +28,4 @@ Passcode: T%Z1R97v
  
 https://byu.zoom.us/rec/play/boLlB7CZP0Lx42D51lr562X9rCjTR3u_nrFHvJMfdPnIHe2SYVrCwRQ4_OuG4Mv12-WQ2pc7FwcAUzVM.D3aJ4vWLU3IBF5xl?continueMode=true&_x_zm_rtaid=JrqM1lAkROWyQHaosIHEyQ.1631649392590.c4367a2b8682ea28c1929b2ba4d39080&_x_zm_rhtaid=840
 No Passcode
+
