@@ -1,3 +1,6 @@
+# Tutorial Video
+https://youtu.be/43iRcwxHqvk
+
 # Supercomputer SLURM commands
 
 See the [Office of Research Computing's](https://rc.byu.edu/wiki/?id=SLURM+Commands) website.
