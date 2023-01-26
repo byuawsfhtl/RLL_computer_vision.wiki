@@ -1,5 +1,9 @@
 ## Creating [Monthly] Training Data 
 
+
+# Upload files to Reverse Indexing
+[How to Upload Data to Reverse Indexing.pdf](https://github.com/Record-Linking-Lab/computer-vision/files/10512723/How.to.Upload.Data.to.Reverse.Indexing.pdf)
+
 # Get finished files from Dropbox: (Timothy Brown) 
 
 - https://byu.app.box.com/folder/139862351694 
@@ -48,3 +52,6 @@ BYU reverse indexing dudes:
 # Overarching Goal:  
 
 This reverse indexing process is a really smart way to have people around the world continuously update our model on their own time. The goal of this side of the project is to make a continuously rolling wheel so that every month, we are able to get the data that people are creating and feed it back into the algorithm as smoothly as possible. Then the Reverse Indexing and Denmark teams will be able to make their models and website continuously better as the years progress.  
+
+
+
