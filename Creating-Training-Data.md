@@ -29,7 +29,7 @@ This is just some paths and commands to get the program up and running.
 5. The csv's and images can then be used to train a model to do segmenting
 
 **Label me can also be accessed using the following: 
-1. 1. Go to the V drive by typing "v:" into the command prompt.  
+1. Go to the V drive by typing "v:" into the command prompt.  
 2. In the command prompt go to the following directory: V:\FHSS-JoePriceResearch\papers\current\tree_growth\homelands\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin.   
 3. once there, type: activate labelme 
 4. then type: python -m labelme
