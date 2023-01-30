@@ -28,12 +28,12 @@ This is just some paths and commands to get the program up and running.
 4. Create polygons around regions of interest and give them proper titles
 5. The csv's and images can then be used to train a model to do segmenting
 
-  **Label me can also be accessed using the following: 
-     - Go to the V drive by typing v: into the command prompt.
-     - In the command prompt go to the following directory: V:\FHSS-JoePriceResearch\papers\current\tree_growth\homelands\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin
-     - once there, type: activate labelme
-     - then type: python -m labelme
-     - This will open the labelme application. From here you can follow instructions 3-5 on the first set instructions given under Labelme.
+**Label me can also be accessed using the following: 
+1. 1. Go to the V drive by typing "v:" into the command prompt.  
+2. In the command prompt go to the following directory: V:\FHSS-JoePriceResearch\papers\current\tree_growth\homelands\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin.   
+3. once there, type: activate labelme 
+4. then type: python -m labelme
+5. This will open the labelme application. From here you can follow instructions 3-5 on the first set instructions given under Labelme.
 
 # Using Labelme
 
