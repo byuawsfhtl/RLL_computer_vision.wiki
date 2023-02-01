@@ -7,14 +7,14 @@ We work in two primary spaces, the supercomputer, which is accessible anywhere, 
 
 When the V drive doesn't show up on a lab computer, add it by opening a file explorer, going to "This PC." Go to the Computer tab and select "Map Network Drive." Select V from the dropdown menu and enter the following path:
 
-\\\DFS1\FHSS\NAS(V)
+\\\DFS4\FHSS\NAS(V)
 
-Once it is mapped, if you do not have access, email Dr. Price to grant you permission to access it.
+Once it is mapped, if you do not have access, email Dr. Price to grant you permission to access it. If the above mapping doesn't work, try different numbers (\\DFS1, \\DFS2, \\DFS3, etc.). This changes from time to time so you might be able to guess the correct number.
 
 
 ## Command line method
 
-Type the following command into a command prompt: `net use V: \\DFS1\FHSS\NAS(V)`
+Type the following command into a command prompt: `net use V: \\DFS4\FHSS\NAS(V)`
 
 # Access Vdrive remotely
 
