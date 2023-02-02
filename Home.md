@@ -41,6 +41,7 @@ When creating a repository, please add a **README.md** that describes the projec
 ## Supercomputer paths:
 | Path | Description |
 | --- | --- |
+| ~/fsl_groups/fslg_JoePriceResearch/compute/tesseract_ocr_env|environment path for Tesseract wrappers (Tesserocr and Pytesseract)|
 | ~/fsl_groups/fslg_census/compute/projects/Mexico_Census | Home path of Mexico Census project |
 | ~/fsl_groups/fslg_census/compute/projects/Mexico_Census/language2 | Language2 classification |
 | ~/fsl_groups/fslg_census/compute/projects/Mexico_Census/language2/class2Env | Environment that can run the HWR training/inference |
