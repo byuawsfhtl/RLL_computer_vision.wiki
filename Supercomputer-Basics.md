@@ -228,7 +228,24 @@ _rm –r env_name – deletes the enviroment_
 
 * rm –r segment_env – deletes the enviroment segment_env
 
-(Conda environments require a slightly different process to create and use. At this point, it is not likely that you will need to use them, but if the situation arises, a few Google searches should give enough direction to figure it out.)
+## A much simpler way-- Using Conda Distributions
+Conda (from Anaconda) is a great data science distribution that has pretty much any package you will ever need. When creating a new environment, it even gives you the most updated Python interpreter. This method can save a lot of headache when you need specialized libraries and packages like Tesseract because it is constantly updated by developers to ensure it includes dependencies that may be missed when using regular pip installs. 
+
+To create an environment in a shared folder:
+
+1. `$ module load miniconda3/latest`
+2. `$ cona init bash` (if in VS Code you will probably need to close the terminal and reopen to initialize)
+3. `$ conda activate` to activate the base conda environment
+4. `$ conda create -p ~/fsl_group/path/env_name` put the path where you want to save the environment and the name you want to save it as in the last extension (env_name).
+5. `$ conda activate ~/fsl_group/path/env_name` activates your new environment
+6. `$ mamba install -c conda-forge opencv` or whatever package you need. **Note:** *mamba is a faster version of Conda and works with all Conda commands. You can use Conda or Mamba interchangebly. Conda-forge is crowd-sourced and most likely to have all of the correct dependencies you need. You can use plain conda install or pip install but they aren't likely to be updated or otherwise work well on the supercomputer.*
+
+Also note that Python is automatically installed or updated with any package you install from Conda. 
+
+To deactivate the conda environment use:
+
+`$ conda deactivate`
+
 
 # Mounting the Supercomputer onto VS code:
 1. Go to Extensions on the Left Sidebar: 
