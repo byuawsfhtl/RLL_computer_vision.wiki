@@ -1,5 +1,5 @@
-# Introduction Using GitHub
-This page (hopefully) will introduce you to the basics of the practical uses of Git and GitHub. It is strongly recommended that you use Git for version control and that you collaborate on your projects using GitHub. This will make turn-over transitions easier and streamline your work in a very powerful way. As you leverage GitHub's power, you will find yourself to be so much more productive.
+# Introduction to Using GitHub
+This page will (hopefully) introduce you to the basics of the practical uses of Git and GitHub. It is strongly recommended that you use Git for version control and that you collaborate on your projects using GitHub. This will make turn-over transitions easier and streamline your work in a very powerful way. As you leverage GitHub's power, you will find yourself to be so much more productive.
 
 
 Still not convinced? Think about your own time starting in the Lab. Were you able to easily find the code you needed and were you able to immediately understand what the code was doing, who did what, and what you need to finish? No? That's the power of GitHub, baby. 
@@ -112,7 +112,7 @@ It describes the project, its goals, and where to get the data, but it is pretty
 For an example of an extremely helpful ReadMe: go to [this repository](https://github.com/Record-Linking-Lab/1940_census#1940_census). You can also take a look at the source code for your favorite package on GitHub and see how they write their ReadMe if you want an example of a highly technical yet extremely helpful ReadMe; we don't expect that level of precision or detail. 
 
 
-industry-standard ReadMes follow this format: 
+industry-standard ReadMes follow this format([source](https://guides.lib.berkeley.edu/how-to-write-good-documentation)): 
 
 
 ![README_Sample](https://user-images.githubusercontent.com/105737771/217962590-7b38d683-7a53-4d69-9a8c-3ebd718cdfaf.png)
