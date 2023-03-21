@@ -26,25 +26,31 @@ Click on title in the top left corner and type in the new name you would like.
 
 # Enter the proper location on images and rename other variables
 **Before:**
-```#saving the strings to be used in the future
-labelme_folder = r"/content/drive/MyDrive/Colab Notebooks/change_this/filepath_2_images" # change this
-save_json_path = r"/content/drive/MyDrive/Colab Notebooks/change_this/my_results.coco" # change this
+```# change these lines
+project_dir = 'coloradoLandHWR'
+image_relative_folder_path = 'row from full training'
 ```
+
 **After:**
-```#saving the strings to be used in the future
-labelme_folder = r"/content/drive/MyDrive/Colab Notebooks/Training/1940_census_CV_training" # change this
-save_json_path = r"/content/drive/MyDrive/Colab Notebooks/Training/1940_census_columns_updated.coco" # change this
+```# change these lines
+project_dir = 'mexicoCensus'
+image_relative_folder_path = 'images'
 ```
 
 **Before:**
-```#THIS SECTION YOU HAVE TO CHANGE!
-cfg.DATASETS.TRAIN = ("train",) #call the dataset you registered to train on
-cfg.MODEL.ROI_HEADS.NUM_CLASSES = 21 # CHANGE THIS!!!
+```##############################
+### CHANGE THIS EVERY TIME ###
+##############################
+model:str = 'COCO-Detection/faster_rcnn_R_50_FPN_3x.yaml'  # can be COCO-InstanceSegmentation/mask_rcnn_R_50_FPN_3x.yaml or COCO-Detection/faster_rcnn_R_50_FPN_3x.yaml; the faster one doesn't need a mask (some datasets don't have a mask)
+num_classes:int = 1  # how many different boxes are there in your training data (if you have first name, last name, birth date => 3 classes)
 ```
+
 **After:**
-```#THIS SECTION YOU HAVE TO CHANGE!
-cfg.DATASETS.TRAIN = ("train",) #call the dataset you registered to train on
-cfg.MODEL.ROI_HEADS.NUM_CLASSES = 3 # the number of categories (title, name, date)
+```##############################
+### CHANGE THIS EVERY TIME ###
+##############################
+model:str = 'COCO-Detection/faster_rcnn_R_50_FPN_3x.yaml'  # can be COCO-InstanceSegmentation/mask_rcnn_R_50_FPN_3x.yaml or COCO-Detection/faster_rcnn_R_50_FPN_3x.yaml; the faster one doesn't need a mask (some datasets don't have a mask)
+num_classes:int = 5  # how many different boxes are there in your training data (if you have first name, last name, birth date => 3 classes)
 ```
 
 # Step 3: Run the code
@@ -74,22 +80,8 @@ In the other tutorial, making snippets was optional. However, because the proces
  
 Before running the code, you will need to create a folder in Google Drive for snippets to be saved to
  
-You should be able to run the remainder of the code without making too many additional changes, with the exception of the final large chunk of code. You will need to change filepaths and possibly the amount of rows in your census.
-**Before:**
-```# CODE THAT DOES THE SEGMENTATION
-bad=[]
-os.chdir("/content/drive/MyDrive/Colab Notebooks/change_this/filepath_2_images") # CHANGE THIS
-files = os.listdir()
-sampleSize = 10 #delete this to run for all images
-finalSampleSize = 0 #delete this to run for all images
-for d in random.sample(files, sampleSize): # change to for d in files: to run on all files
-    if d[-4:] == '.jpg':
-        try:
-            print("Segmenting", d)
-            os.chdir("/content/drive/MyDrive/Colab Notebooks/change_this/filepath_2_images") # CHANGE TO CORRECT FILEPATH
-            im = cv2.imread(d)
-```
-**After:**
+There used to be code, but it tended to be overspecialized for each task. Here is an example. 
+
 ```# CODE THAT DOES THE SEGMENTATION
 bad=[]
 os.chdir("/content/drive/MyDrive/Colab Notebooks/Training/1940_census_CV_training") # CHANGE THIS
@@ -102,39 +94,23 @@ for d in random.sample(files, sampleSize): # change to for d in files: to run on
             print("Segmenting", d)
             os.chdir("/content/drive/MyDrive/Colab Notebooks/Training/1940_census_CV_training") # CHANGE TO CORRECT FILEPATH
             im = cv2.imread(d)
-```
 
-**Before:**
-```
-    os.chdir("/content/drive/MyDrive/Colab Notebooks/change_this/segments") # CHANGE THIS: path to snippets
-    num_rows = 41                                                           # CHANGE THIS (if needed)
-```
-**After:**
-```
     os.chdir("/content/drive/MyDrive/Colab Notebooks/Training/segments") # CHANGE THIS: path to snippets
     num_rows = 51                                                        # CHANGE THIS (if needed)
-```
 
-If you are running the code in the same session that you trained the model in, run the first chunk of code after "Test Segmentation" and skip the second chunk. If you are not running the code in the same session that you trained the model in, skip the first chunk of code after "Test Segmentation", and then run the second chunk of code after changing the path to the model weights to the correct spot
-
-**Chunk 1**
-```# ONLY RUN THIS CELL IF YOU HAVE TRAINED THE MODEL IN THIS SESSION
+# ONLY RUN THIS CELL IF YOU HAVE TRAINED THE MODEL IN THIS SESSION
 # Skip this cell if you trained the model in a previous session
 cfg.MODEL.WEIGHTS = os.path.join(cfg.OUTPUT_DIR, "model_final.pth")
-```
-**Chunk 2**
-```# ONLY RUN THIS CELL IF YOU HAVE ALREADY TRAINED THE MODEL AND HAVE UPLOADED IT TO YOU GOOGLE DRIVE
+
+# ONLY RUN THIS CELL IF YOU HAVE ALREADY TRAINED THE MODEL AND HAVE UPLOADED IT TO YOU GOOGLE DRIVE
 # Skip this cell if you trained the model in this session
 # This cell creates the model from the final weights that were previously set
 os.chdir(r"/content/drive/MyDrive/Colab Notebooks")
 cfg = get_cfg()
 cfg.merge_from_file(model_zoo.get_config_file("COCO-InstanceSegmentation/mask_rcnn_R_50_FPN_3x.yaml"))
 cfg.MODEL.ROI_HEADS.BATCH_SIZE_PER_IMAGE = 512
-```
-You will run all the remaining code chunks until you reach the last two chunks of code. If your images are saved in a jpg format, run the second-to-last chunk of code and skip the last chunk of code. If your images are saved in a jp2 format, skip the second-to-last chunk of code and run the last chunk of code.
 
-**Second-to-last block (Run with JPG files):**
-```#This is the cleaned up code that segments properly
+#This is the cleaned up code that segments properly
 #When using this code, make sure you have the updated code for make_snippets and crop_image_from_box
 #This code is to use on jpg images only. See a cell below for edits that allow it to run for both jp2 and jpg files
 
@@ -144,9 +120,8 @@ os.chdir("/content/drive/MyDrive/Colab Notebooks/change_this/filepath_2_images")
 files = os.listdir()
 sampleSize = 10 #delete this to run for all images
 finalSampleSize = 0 #delete this to run for all images
-```
-**Last block (Run with JP2 files):**
-```# This is the same as the code from above, however it is tested/adapted to work with both jp2 files and jpg's
+
+# This is the same as the code from above, however it is tested/adapted to work with both jp2 files and jpg's
 # CODE THAT DOES THE SEGMENTATION
 bad =[]
 os.chdir("/content/drive/MrDrive/Colab Notebooks/change_this/jpg_and_jp2_images") # CHANGE TO CORRECT FILEPATH
