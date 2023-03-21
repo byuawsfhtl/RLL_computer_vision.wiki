@@ -8,7 +8,9 @@ Because a lot of the steps are similar or the same, there is a lot of crossover 
 ## Segmenting Part Needs to be edited: Using Detectron2 On GoogleColab Via Jupyter Notebook
 One of the benefits of using Jupyter Notebook and Google Colab is that it helps us visualize how our model is doing. You may want to make a copy of the following Jupyter Notebook and modify it for the project you are working on.
 Detectron2 Grid Model Base Code
-https://colab.research.google.com/drive/1pKUldyaq9FiH25LDJXQLeHEVJVhqzWBP?usp=sharing
+~https://colab.research.google.com/drive/1pKUldyaq9FiH25LDJXQLeHEVJVhqzWBP?usp=sharing~
+
+https://colab.research.google.com/drive/17GtCt0uinU5sm0fE1YdsxpdKvahfkYEm?usp=sharing
  
 (Click on the link and select "File", "Save a copy in Drive" at the top left corner)
 
