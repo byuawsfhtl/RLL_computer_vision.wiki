@@ -3,6 +3,10 @@ This provides a collection of functions for editing labelme json files (which in
 
 Most functions return a dictionary. This is (commonly) a json object for the entire file. This can then be dumped to a file (with _saveFile_).
 
+## Model to LabelMe (supercomputer) 
+`~/fsl_groups/fslg_census/compute/projects/colorado_patents_hwr` has a few examples of converting model output to LabelMe data (see `colSegmentation.py` and `rowSegmentation.py`). The only change is instead of cropping an image, the left/right/top/bottom values are used to create a polygon and this is saved in the LabelMe json format.
+
+
 ## General functions 
 
 `loadFile(fileName:str, workingDir:str) -> dict:`
@@ -20,19 +24,31 @@ Don't move into the directory, but the same as above.
 Dumps the data (json parsable) into fileName.
 
 example: `saveFile(jsonName, orderFile(loadFile(jsonName)))`
+
 ***
+
+## Functions that create shapes 
+
 `addShapes(jsonName:str, workingDir:str = r'V:\FHSS-JoePriceResearch\papers\current\colorado_land_patents\data\tract books\row from full training'):`
 
 Interpolates between shapes; if a user annotated every other, this fills in the missing shapes.
 
 example: `addShapes('record_image_vol_88_num_5.json', r'V:\FHSS-JoePriceResearch\papers\current\colorado_land_patents\data\tract books\row from full training')`
+
 ***
+
+## Functions that analyze shapes 
+
 `checkShapes(workingDir:str = r'V:\FHSS-JoePriceResearch\papers\current\colorado_land_patents\data\tract books\row from full training'):`
 
 Moves thru the folder and outputs image names with bad polygons. A polygon is bad if there are not exactly 4 points.
 
 example: `checkShapes(r'V:\FHSS-JoePriceResearch\papers\current\colorado_land_patents\data\tract books\row from full training')`
+
 ***
+
+## Functions that edit shapes
+
 `rectToPoly(j:dict) -> dict:`
 
 Changes rectangles (model output) to polygons (easier to adjust for training).
