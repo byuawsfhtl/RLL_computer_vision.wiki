@@ -2,7 +2,7 @@
 This document provides a guide on how to run inference (i.e. predict) using the transcription neural networks developed at SDU and deployed at BYU.
 
 ## Before running HWR...
-Some datasets have a lot of blank images. These images don't need to be run through the entire hwr pipeline. We have a tool that can detect if an image is blank, a dash, quotes, or has words. See `~/fsl_groups/fslg_census/tools/blank_recognition` for the project files and the README in that folder for instructions on how to run it.
+Some datasets have a lot of blank images. These images don't need to be run through the entire hwr pipeline. We have a tool that can detect if an image is blank, a dash, quotes, or has words. See `~/fsl_groups/fslg_census/tools/blank_recognition` (on the supercomputer) for the project files and the README in that folder for instructions on how to run it.
 
 
 # General Information
