@@ -6,7 +6,7 @@ Some datasets have a lot of blank images. These images don't need to be run thro
 
 
 # General Information
-The predict packages are located here: `/fslhome/fslcollab280/fsl_groups/fslg_census1940/compute/denmark_hwr/predict-packages`.
+The predict packages are located here: `~/fsl_groups/fslg_census1940/compute/denmark_hwr/predict-packages`.
 The file `predict.sh` is responsible for all packages: No matter which package needs to be used, `predict.sh` should be called.
 Calling the correct package is then handled by `predict.sh`.
 
