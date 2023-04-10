@@ -1,6 +1,10 @@
 # Guide
 This document provides a guide on how to run inference (i.e. predict) using the transcription neural networks developed at SDU and deployed at BYU.
 
+## Before running HWR...
+Some datasets have a lot of blank images. These images don't need to be run through the entire hwr pipeline. We have a tool that can detect if an image is blank, a dash, quotes, or has words. See `~/fsl_groups/fslg_census/tools/blank_recognition` for the project files and the README in that folder for instructions on how to run it.
+
+
 # General Information
 The predict packages are located here: `/fslhome/fslcollab280/fsl_groups/fslg_census1940/compute/denmark_hwr/predict-packages`.
 The file `predict.sh` is responsible for all packages: No matter which package needs to be used, `predict.sh` should be called.
