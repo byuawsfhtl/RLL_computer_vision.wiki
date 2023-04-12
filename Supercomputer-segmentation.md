@@ -2,9 +2,27 @@
 
 Segmentation is cropping an image to just small text boxes. This is done to isolate single bits of text (name on the top of the page, the date next to it, and the title of the document can all be segmented into snippets). 
 
+## Running a model 
 
+See either the files in the [GitHub](https://github.com/Record-Linking-Lab/computer-vision/tree/main/segmentation) or on the super computer (at `~/fsl_groups/fslg_census/tools/segmentation`, there's a readme there that has this same information). 
 
-## Issues running Detectron2?
+**Before use:**
+- get a model trained on your segmentation task 
+- get images to run segmentation on 
+
+**To use:**
+1. copy the files to your project directory
+2. edit the variables at the start of *segmentation.py* to have file paths that match your project 
+3. edit *jobSegment.sh* to have your email (for email notifications) 
+4. run `sbatch jobSegment.sh`
+
+.
+
+.
+
+.
+
+## Troubleshooting Detectron2
 
 If you are hitting issues with the current Detectron2 environment provided by the scripts, try using a different one, making a new one, or fixing the existing one (carefully though).
  
