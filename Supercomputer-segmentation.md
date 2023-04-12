@@ -27,11 +27,9 @@ You can activate your environment by running `source env_name/bin/activate`
 
 **Downloading packages for Detectron2**
 
-After activating your environment, you can begin downloading packages. Install open cv with `pip install opencv-python`.
+After activating your environment, you can begin downloading packages. Install open cv with `pip install opencv-python`. To get detectron2 follow the instructions [here](https://github.com/facebookresearch/detectron2/blob/main/INSTALL.md#install-pre-built-detectron2-linux-only). This table tells you the command to run to get a specific version of detectron2 given some CUDA version (you can find this with `nvidia-smi`) and a torch version (get the latest compatible version from [here](https://pytorch.org/get-started/previous-versions/)). 
 
-TODO: torch and detectron2
-
-After following all of these steps, your environment should be able to run Detectron2. If there are additional packages you need, activate your environment and download the necessary packages into it (most likely by using pip).
+Your environment should be able to run Detectron2. If there are additional packages you need, activate your environment and download the necessary packages into it (most likely by using pip).
 
 # OLD INSTRUCTIONS 
 This isn't the best method anymore, but it can help you understand older projects if they are using this method. 
