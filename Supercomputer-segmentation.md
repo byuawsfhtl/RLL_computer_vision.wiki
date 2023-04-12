@@ -2,8 +2,12 @@
 
 Segmentation is cropping an image to just small text boxes. This is done to isolate single bits of text (name on the top of the page, the date next to it, and the title of the document can all be segmented into snippets). 
 
-## Running Detectron2
 
+
+## Issues running Detectron2?
+
+If you are hitting issues with the current Detectron2 environment provided by the scripts, try using a different one, making a new one, or fixing the existing one (carefully though).
+ 
 There are existing environments that should be able to run Detectron2. 
  
 ### Using an existing environment 
