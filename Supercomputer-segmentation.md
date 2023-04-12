@@ -1,32 +1,29 @@
 # A note on segmentation
 
-Depending on the type of segmentation you are doing, the process changes. This method should be used on records that are not split into rows and columns, such as death records and birth certificates.
- 
-If segmenting records in a grid format, such as census records, look at the "Segmentation on the Supercomputer: Grid Method"
- 
-There is a lot of crossover between the processes however, so much of this information will be repeated.
+Segmentation is cropping an image to just small text boxes. This is done to isolate single bits of text (name on the top of the page, the date next to it, and the title of the document can all be segmented into snippets). 
 
-# Creating an environment that can run Detectron2
+# Running Detectron2
 
 There are existing environments that should be able to run Detectron2. 
  
-**Environments that can run Detectron2**
+## Using an existing environment 
+Use one of the following environments:
+```
+~/fsl_groups/fslg_census/compute/projects/segment_env
+~/fsl_groups/fslg_death/compute/new_death_env
+~/fsl_groups/fslg_census/compute/envs/census_box_env
+```
 
-/fsl_groups/fslg_census/compute/projects/segment_env
-/fsl_groups/fslg_death/compute/new_death_env
-/fsl_groups/fslg_census/compute/envs/census_box_env
- 
 If activating these environments do not work, or a new environment is needed, the steps below should help you create a new environment.
 
-**Creating an environment**
+## Creating an environment
 
-_module load python/3.8_
- 
-_virtualenv env_name_
- 
-You can activate your environment by running the following line of code:
+```
+module load python/3.8
+virtualenv env_name
+```
 
-_source env_name/bin/activate_
+You can activate your environment by running `source env_name/bin/activate`
 
 **Downloading packages for Detectron2**
 
@@ -83,7 +80,7 @@ Some examples of what your scripts might look like after editing end:
 * ohio_segment.py (example of project_segment.py)
 * ohio_segment.sh (example of segment.sh)
 
-# TODO: EDIT THIS PARAGRAPH
+# Very old, not up to date 
 These files can be found in the Files section in Microsoft Teams (warning: deprecated), in the segmentation folder. You can download them by clicking on the three dots next to the name of the file. You can also view the file by clicking on its name. 
 
 Alternatively, you can use the cp command on the supercomputer to copy an existing file to a new location. You can also copy existing files to use as a base, and then edit them on the supercomputer.
@@ -126,22 +123,22 @@ Your snippets will either be held within your segmented images directory or the 
 Example file structure:
 ```
 project
--- album_labels.txt
--- bounding boxes
--- -- box1
--- -- box2
+|- album_labels.txt
+|- bounding boxes
+   |- box1
+   |- box2
 ...
--- imgs
--- -- directory_prep.py
--- -- restructure_year.py
--- -- orig
--- -- -- pic1.jpg
--- -- -- pic2.jpg
+|- imgs
+   |- directory_prep.py
+   |- restructure_year.py
+   |- orig
+      |- pic1.jpg
+      |- pic2.jpg
 ...
--- -- segmented
--- -- -- snippets
--- -- -- -- snip1.jpg
--- -- -- -- snip2.jpg
+   |- segmented
+      |- snippets
+         |- snip1.jpg
+         |- snip2.jpg
 ...
 ```
 
