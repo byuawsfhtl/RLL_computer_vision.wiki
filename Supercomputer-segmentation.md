@@ -1,12 +1,12 @@
-# A note on segmentation
+# Segmentation
 
 Segmentation is cropping an image to just small text boxes. This is done to isolate single bits of text (name on the top of the page, the date next to it, and the title of the document can all be segmented into snippets). 
 
-# Running Detectron2
+## Running Detectron2
 
 There are existing environments that should be able to run Detectron2. 
  
-## Using an existing environment 
+### Using an existing environment 
 Use one of the following environments:
 ```
 ~/fsl_groups/fslg_census/compute/projects/segment_env
@@ -16,7 +16,7 @@ Use one of the following environments:
 
 If activating these environments do not work, or a new environment is needed, the steps below should help you create a new environment.
 
-## Creating an environment
+### Creating an environment
 
 ```
 module load python/3.8
@@ -27,29 +27,16 @@ You can activate your environment by running `source env_name/bin/activate`
 
 **Downloading packages for Detectron2**
 
-After activating your environment, you can begin downloading packages. Start by running the following pip commands to download the following packages:
- 
-```
-pip install torch==1.7
-pip install torchvision==0.8.2
-pip install opencv-python
-```
-(There may be some other packages that need to be installed, but that will be a trial and error process. This should hopefully be sufficient. If there are other packages that need to be downloaded, it will be updated here.)
- 
-Go to the following link and copy and paste the code that matches the requirements in order to download Detectron2 (It should be torch 1.7 and CUDA 10.1)
-https://detectron2.readthedocs.io/en/latest/tutorials/install.html#install-pre-built-detectron2-linux-only
- 
-To check your CUDA:
-```
-python
-import torch
-torch.version.cuda
-exit()
-```
+After activating your environment, you can begin downloading packages. Install open cv with `pip install opencv-python`.
+
+TODO: torch and detectron2
 
 After following all of these steps, your environment should be able to run Detectron2. If there are additional packages you need, activate your environment and download the necessary packages into it (most likely by using pip).
 
-# Create necessary directories
+# OLD INSTRUCTIONS 
+This isn't the best method anymore, but it can help you understand older projects if they are using this method. 
+
+## Create necessary directories
 
 **Create necessary directories**
 
@@ -68,7 +55,7 @@ In order to have all the proper directories:
 4. (Optional) Within the original images directory make a decompressed and compressed directories (i.e. ohio_death_3/imgs/orig/decompressed, ohio_death_3/imgs/orig/compressed)
 5. (Optional) Within the segmented images directory make a snippets directory (i.e. ohio_death_3/imgs/segmented/snippets)
 
-# Create Necessary Scripts
+## Create Necessary Scripts
 
  
 You'll need to make copies of, and modify the following scripts to use the proper directories.
@@ -80,7 +67,7 @@ Some examples of what your scripts might look like after editing end:
 * ohio_segment.py (example of project_segment.py)
 * ohio_segment.sh (example of segment.sh)
 
-# Very old, not up to date 
+## Very old, not up to date 
 These files can be found in the Files section in Microsoft Teams (warning: deprecated), in the segmentation folder. You can download them by clicking on the three dots next to the name of the file. You can also view the file by clicking on its name. 
 
 Alternatively, you can use the cp command on the supercomputer to copy an existing file to a new location. You can also copy existing files to use as a base, and then edit them on the supercomputer.
@@ -93,7 +80,7 @@ This may be the easier option.
 
 The majority of modifications to the scripts will be adjusting for proper filepaths and adjusting for proper number of classes. (The changes made will be similar to the changes that will be made to the Google Colab scripts)
 
-# Move Files Over
+## Move Files Over
 You will now want to start making sure you have all of the proper scripts, weights, etc. in your directories.
  
 You can move your files over from the home desktop you are using by using the scp command:
@@ -142,7 +129,7 @@ project
 ...
 ```
 
-# Segmentation
+## Segmentation
 
 run directory_prep.py or restructure_year.py and snippet_mkdir.py on the directory holding the images you will be segmenting
 
@@ -175,7 +162,7 @@ You can check on the progress of the segmentation
 
 Often times, you will not have enough filespace to run segmentation on every directory you need. You will need to compress (and remove) files that you have completed segmentation for. This is covered in more detail in the next section.
 
-# General File Management
+## General File Management
 
  
 Because the supercomputer has a limited amount of space, we often will be decompressing and compressing files to make sure we have enough room to run segmentation. After segmenting a folder, you will want to compress it (and then remove the old files) immediately afterwards in order to conserve space on the supercomputer.
