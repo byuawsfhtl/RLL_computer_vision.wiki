@@ -4,7 +4,7 @@ Segmentation is cropping an image to just small text boxes. This is done to isol
 
 ## Running a model 
 
-See either the files in the [GitHub](https://github.com/Record-Linking-Lab/computer-vision/tree/main/segmentation) or on the super computer (at `~/fsl_groups/fslg_census/tools/segmentation`, there's a readme there that has this same information). 
+See either the files in the [GitHub](https://github.com/Record-Linking-Lab/computer-vision/tree/main/segmentation) or on the super computer (at `~/fsl_groups/fslg_census/tools/segmentation`, there's a readme there that has this same information). *tableSegmentation.py* is a work in progress.
 
 **Before use:**
 - get a model trained on your segmentation task 
@@ -12,7 +12,7 @@ See either the files in the [GitHub](https://github.com/Record-Linking-Lab/compu
 
 **To use:**
 1. copy the files to your project directory
-2. edit the variables at the start of *segmentation.py* to have file paths that match your project 
+2. edit the variables at the start of *segmentation.py*/*tableSegmentation.py* to have file paths / parameters that match your project 
 3. edit *jobSegment.sh* to have your email (for email notifications) 
 4. run `sbatch jobSegment.sh`
 
