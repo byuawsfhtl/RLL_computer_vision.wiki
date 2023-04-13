@@ -4,7 +4,7 @@ This provides a collection of functions for editing labelme json files (which in
 Most functions return a dictionary. This is (commonly) a json object for the entire file. This can then be dumped to a file (with _saveFile_).
 
 ## Model to LabelMe (supercomputer) 
-`~/fsl_groups/fslg_census/compute/projects/colorado_patents_hwr` has a few examples of converting model output to LabelMe data (see `colSegmentation.py` and `rowSegmentation.py`). The only change is instead of cropping an image, the left/right/top/bottom values are used to create a polygon and this is saved in the LabelMe json format.
+[This](https://github.com/Record-Linking-Lab/computer-vision/blob/main/examples/modelToLabelMe.py) script is an example of the process. The only change from normal segmentation is instead of cropping an image, the left/right/top/bottom values are used to create a polygon and this is saved in the LabelMe json format.
 
 
 ## General functions 
