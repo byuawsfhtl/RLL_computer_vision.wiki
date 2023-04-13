@@ -81,6 +81,13 @@ You will need to enter your password and a duo authentication number every time 
  
 Congratulations! You have successfully trained a segmentation model!
 
+# (Optional): Convert predictions into training data
+If your model isn't performing as well as you want, you can convert the output to training data (to further improve the model). [This](https://github.com/Record-Linking-Lab/computer-vision/blob/main/examples/modelToLabelMe.py) is an example of the process. It converts the model output to LabelMe output. Humans should then go in and validate / modify the output (this normally takes a lot faster than creating the labels from scratch). Once the labels are all edited, this is valid training data for the model. 
+
+To edit the model output, see [this](https://github.com/Record-Linking-Lab/computer-vision/wiki/labelmeEdits.py) script. 
+
+
+
 # (Optional): Create snippets on Google Collab (not recommended) 
 Google Collab gives you limited GPU time and will disconnect your runtime if you leave it running for too long without any "activity". On the other hand, you can always run a small sample of images to gauge the output quality in a more interactive environment. For full datasets, use the supercomputer. If you want to set model quality, you can use Google Collab. 
   
