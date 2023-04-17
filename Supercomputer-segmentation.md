@@ -53,6 +53,12 @@ After activating your environment, you can begin downloading packages. Install o
 
 Your environment should be able to run Detectron2. If there are additional packages you need, activate your environment and download the necessary packages into it (most likely by using pip).
 
+.
+
+.
+
+.
+
 # OLD INSTRUCTIONS 
 This isn't the best method anymore, but it can help you understand older projects if they are using this method. 
 
