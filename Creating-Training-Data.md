@@ -37,7 +37,6 @@ This is just some paths and commands to get the program up and running.
 
 # Using Labelme
 
- 
 You can press open or open directory. Open will show photos and open directory will only show folders. I suggest using open directory and navigating to the folder of interest. After opening that folder, and image should pop up and all the files in the folder should show up in the file list (bottom right) like so:
 
 ![1](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/1.png?raw=true)
@@ -52,16 +51,13 @@ Make sure your labels are consistent and we suggest that under file, you press "
 
 ![3](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/3.png?raw=true)
 
-# Using Environments
+## Using Environments
 
- 
 Open command prompt (on the remote desktop or lab computer)
 
 **For Lab Computers**
-```
-V:\tools\envs\labelme\Scripts\activate
-python -m labelme
-```
+
+See above
 
 ![4](https://raw.githubusercontent.com/Record-Linking-Lab/computer-vision/main/Wiki/Making%20Training%20Data%20Specifics/4.png?raw=true)
 
@@ -88,6 +84,9 @@ Here are a few shortcuts that should help speed up the labeling process:
 - **Ctrl + :** Zoom in. (You can also scroll forward on your mouse wheel while pressing Ctrl)
 - **d:** Move to the next image.
 - **a:** Move to the previous image.
+
+## Labelme hacks
+[This](https://github.com/Record-Linking-Lab/computer-vision/wiki/labelmeEdits.py) page shows a tool to speed up making labelme data. For example, if labeling a table format, you can get away with labeling every other row. It also allows mass edits, sorting of polygons, etc.
 
 ## Labelme's Output
 Labelme creates .json files for every labeled image.
