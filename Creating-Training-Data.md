@@ -1,7 +1,7 @@
 There are two different teams that can help us create training data, whether it be for HWR or for segmenting
 
 ## First Response Team:
-Current team lead: Britton Davis: brittonpdavis.ed@gmail.com
+Current team lead: see the RA schedule 
 
 Just send them instructions and some examples.
 
@@ -22,7 +22,7 @@ To have transcriptions for each image, we need a CSV with the image name and the
 
 ## Labelme
 This is just some paths and commands to get the program up and running.
-1. Activate the environment by running: `V:\FHSS-JoePriceResearch\papers\current\tree_growth\homelands\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\Scripts\activate labelme`
+1. Activate the environment by running: `V:\tools\envs\labelme\Scripts\activate`
 2. Run the program by running `python -m labelme`
 3. Open up the directory that you images are in
 4. Create polygons around regions of interest and give them proper titles
@@ -57,13 +57,9 @@ Make sure your labels are consistent and we suggest that under file, you press "
  
 Open command prompt (on the remote desktop or lab computer)
 
-Navigate to V:\FHSS-JoePriceResearch\papers\current\tree_growth\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin, activate the environment, and open labelme. This can be done in four lines of code.
-
 **For Lab Computers**
 ```
-V:
-cd \FHSS-JoePriceResearch\papers\current\tree_growth\US\Skagit\skagit_obits\1_Layout_Parser_Code\Miniconda\condabin
-activate labelme
+V:\tools\envs\labelme\Scripts\activate
 python -m labelme
 ```
 
