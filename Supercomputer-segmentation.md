@@ -1,6 +1,6 @@
 # Segmentation
 
-Segmentation is cropping an image to just small text boxes. This is done to isolate single bits of text (name on the top of the page, the date next to it, and the title of the document can all be segmented into snippets). 
+Segmentation is cropping an image to small text boxes (snippets). This is done to isolate single bits of text: a name on the top of the page, the date next to it, and the title of the document can all be segmented into snippets. 
 
 ## Running a model 
 
@@ -11,7 +11,7 @@ See either the files in the [GitHub](https://github.com/Record-Linking-Lab/compu
 - get images to run segmentation on 
 
 **To use:**
-1. copy the files to your project directory
+1. copy the python / sh files to your project directory
 2. edit the variables at the start of *segmentation.py*/*tableSegmentation.py* to have file paths / parameters that match your project 
 3. edit *jobSegment.sh* to have your email (for email notifications) 
 4. run `sbatch jobSegment.sh`
@@ -45,7 +45,7 @@ module load python/3.8
 virtualenv env_name
 ```
 
-You can activate your environment by running `source env_name/bin/activate`
+You can activate your environment by running `source env_path/bin/activate`
 
 **Downloading packages for Detectron2**
 
