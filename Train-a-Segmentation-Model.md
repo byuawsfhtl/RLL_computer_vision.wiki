@@ -71,6 +71,7 @@ Run the prediction chunks of code to get some visualization on how the segmentat
 You will need to use `scp` from your command line in order to move the weights over to the supercomputer. In the command line, move to the location of your weights, (probably downloads). Then use scp to copy over the weights
  
 It will look something like this:
+
 `scp weights_name.pth username@ssh.rc.byu.edu:/fslhome/username/fsl_groups/fslg_groupname/compute/desired_location/of_weights`
  
 Example:
@@ -89,6 +90,6 @@ To edit the model output, see [this](https://github.com/Record-Linking-Lab/compu
 
 
 # (Optional): Create snippets on Google Collab (not recommended) 
-Google Collab gives you limited GPU time and will disconnect your runtime if you leave it running for too long without any "activity". On the other hand, you can always run a small sample of images to gauge the output quality in a more interactive environment. For full datasets, use the supercomputer. If you want to set model quality, you can use Google Collab. 
+Google Collab gives you limited GPU time and will disconnect your runtime if you leave it running for too long without any "activity". On the other hand, you can always run a small sample of images to gauge the output quality in a more interactive environment. For full datasets, use the supercomputer. If you want to gauge model quality, you can use Google Collab. 
   
-There used to be code, but it tended to be overspecialized for each task. There are a few examples at the end of the file.
+There is code, but it is overspecialized for the task it was created for. See the examples at the end of the notebook.
