@@ -36,7 +36,7 @@ In python, we often use the [Pytesseract](https://pypi.org/project/pytesseract/)
 There are options to thread (read several images at the same time) with Pytesseract that can boost optimality.
 
 ### Tesserocr
-If speed is an issue or you would like to access word or character attributes such as boldness, letter case (e.g., uppercase or lowercase letters) or identify the font type, you should use [Tesserocr](https://github.com/sirfz/tesserocr). This wrapper wraps to C++ and only loads the model once. Threading is also available. 
+If speed is an issue or you would like to access word or character attributes such as boldness, letter case (e.g., uppercase or lowercase letters) or identify the font type, you should use [Tesserocr](https://github.com/sirfz/tesserocr). This wrapper wraps to C++ and only loads the model once. Threading is also available. [Here](https://github.com/ColZoel/comupter-vision/wiki/OCR#tesserocr-1) is consolidated documentation of many of the basic things you can do with Tesserocr.
 
 Unlike Pytesseract, most of the preprocessing such as skew adjustment and line recognition is done in-house, resulting in less written code for you. 
 
