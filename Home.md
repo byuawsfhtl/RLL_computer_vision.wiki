@@ -4,6 +4,10 @@
 <br>*Mapping the V drive to a Lab Computer* has been moved to [V Drive](https://github.com/Record-Linking-Lab/computer-vision/wiki/V-Drive#mapping-the-vdrive-to-a-lab-computer) 
 <br>*Sending Data for HWR* has been moved to [Denmark: Handwriting Training](https://github.com/Record-Linking-Lab/computer-vision/wiki/Denmark:-Hand-Writing-Training#sending-data-for-hwr)
 
+## WILFORD WOODRUFF PROJECT INTRODUCTION (not on GitHub)
+
+https://youtu.be/KkkEL-u7Xzs
+
 ## Welcome
 
 [skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki#supercomputer-paths)
