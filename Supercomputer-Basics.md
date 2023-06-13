@@ -13,7 +13,7 @@ https://rc.byu.edu/
 
 After following the link click request an account in the top right corner. Agree to the various terms and conditions and fill out the application.
 
-When asked for a sponsor in the application you should use: jpp6 (Joe Price)
+Sponsor: **jpp6** (Joe Price)
 
 When asked about justification, main points to include are that you need to use the supercomputer’s GPU’s for image segmentation and handwriting recognition, and that you are a part of Dr. Price’s Computer Vision research team. My original justification was:
 
