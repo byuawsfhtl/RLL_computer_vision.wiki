@@ -22,9 +22,9 @@ If you are not familiar with using git or GitHub, review this [quickstart](https
 
 When you start a new project or continue a current project, please use repositories in the [computer-vision team](https://github.com/orgs/Record-Linking-Lab/teams/computer-vison/repositories) (not the [RLL organization](https://github.com/Record-Linking-Lab) or the repository housing this wiki) and push your changes to a branch there if at all possible. This allows other RAs to access the code, see your changes, and make their own contributions in a centralized location that saves space in the Vdrive and the supercomputer. It is also much clearer what work is done and what work needs to be finished when there are turnovers of RAs. 
 
-If you don't have access to the team for some reason, please contact [ethanhsimmons@gmail.com](mailto:ethanhsimmons@gmail.com) to be added. 
+If you don't have access to the team for some reason, please contact [jroubido@byu.edu](mailto:jroubido@byu.edu) to be added. 
 
-When creating a repository, please add a **README.md** that describes the project, its goals, and locations for data. Nothing fancy, but it should effectively present the project. 
+When creating a repository, please add a **README.md** that describes the project, its goals, and locations for data. It should effectively present the project. 
 
 ### Suggested GitHub tools
 - **Issues:** if there is a specific problem you are working on or find a bug in the code, you can add an issue to let anyone interested in that project know of the problem. There is space for conversations about it and someone who might be more experienced with the problem could get to it quicker than if we talk about it in a team meeting. 
