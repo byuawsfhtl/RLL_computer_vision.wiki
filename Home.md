@@ -1,9 +1,3 @@
-*Tesseract on the Supercomputer* has been moved to [OCR](https://github.com/Record-Linking-Lab/computer-vision/wiki/OCR#installing-tesseract) 
-<br>*How to mount the Supercomputer onto VS code* has been moved to [Supercomputer Basics](https://github.com/Record-Linking-Lab/computer-vision/wiki/Supercomputer-Basics#mounting-the-supercomputer-onto-vs-code) 
-<br>*Making Training Data Specifics* has been moved to [Creating Training Data](https://github.com/Record-Linking-Lab/computer-vision/wiki/Creating-Training-Data#using-labelme) 
-<br>*Mapping the V drive to a Lab Computer* has been moved to [V Drive](https://github.com/Record-Linking-Lab/computer-vision/wiki/V-Drive#mapping-the-vdrive-to-a-lab-computer) 
-<br>*Sending Data for HWR* has been moved to [Denmark: Handwriting Training](https://github.com/Record-Linking-Lab/computer-vision/wiki/Denmark:-Hand-Writing-Training#sending-data-for-hwr)
-
 ## Welcome
 
 [skip to supercomputer paths](https://github.com/Record-Linking-Lab/computer-vision/wiki#supercomputer-paths)
