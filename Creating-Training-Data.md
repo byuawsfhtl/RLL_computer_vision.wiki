@@ -1,6 +1,6 @@
 There are two different teams that can help us create training data, whether it be for HWR or for segmenting
 
-## First Response Team:
+## Rapid Response Team:
 Current team lead: see the RA schedule 
 
 Just send them instructions and some examples.
