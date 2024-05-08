@@ -17,7 +17,7 @@ Sponsor: **jpp6** (Joe Price)
 
 When asked about justification, main points to include are that you need to use the supercomputer’s GPU’s for image segmentation and handwriting recognition, and that you are a part of Dr. Price’s Computer Vision research team. My original justification was:
 
-“I am working on the computer vision team for Dr. Joe Price's research group. I'll need access to the fslg_census, fslg_handwriting, and fslg_death groups. I will mainly be using Python to do image segmentation and handwriting recognition. I'll need access to GPUs on occasion, maybe 12GB of VRAM if that's available.”
+“I am working on the computer vision team for Dr. Joe Price's research group.”
 
 Yours does not need to be this specific.
 
@@ -30,8 +30,6 @@ You will likely want access to the following file sharing groups:
 > fslg_death
 
 > fslg_handwriting
-
-> fslg_JoePriceResearch 
 
 After completing the form, Dr. Price will give approval which should give you access to the supercomputer.
 
